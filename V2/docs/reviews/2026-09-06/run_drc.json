@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 8,
+  "result": {
+    "content": [
+      {
+        "text": "{\"errors\":1,\"filtered_count\":1,\"severity_filter\":\"warning\",\"shown\":1,\"total_violations\":1,\"truncated\":false,\"violations\":[{\"description\":\"Board has malformed outline (no edges found on Edge.Cuts layer)\",\"pos\":null,\"severity\":\"error\"}],\"warnings\":0}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+}

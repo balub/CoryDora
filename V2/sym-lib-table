@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+
+  (lib (name "ISC-nRF52840-MODULE") (type "KiCad") (uri "${KIPRJMOD}/libraries/ISC/ISC-nRF52840-MODULE.kicad_sym") (options "") (descr ""))
+)

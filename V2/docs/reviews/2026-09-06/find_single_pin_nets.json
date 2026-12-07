@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 11,
+  "result": {
+    "content": [
+      {
+        "text": "{\"nets\":[{\"net\":\"D1{slash}BATT_MSR\",\"type\":\"NetLabel\",\"x\":217.17,\"y\":106.68},{\"net\":\"DD+\",\"type\":\"NetLabel\",\"x\":48.26,\"y\":43.18},{\"net\":\"DD-\",\"type\":\"NetLabel\",\"x\":48.26,\"y\":48.26}],\"single_pin_net_count\":3}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+}

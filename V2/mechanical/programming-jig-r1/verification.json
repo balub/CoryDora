@@ -1,0 +1,19 @@
+{
+  "valid_solid": true,
+  "watertight_mesh": true,
+  "volume_mm3": 5059.944429932644,
+  "plate_mm": [
+    76.2,
+    11.2,
+    6.0
+  ],
+  "mount_holes_mm": 2.2,
+  "pin_holes_mm": 0.8,
+  "pin_pitch_mm": 3,
+  "mount_span_mm": 65,
+  "current_position_export_matches": true,
+  "physical_fit_tested": false,
+  "pogo_size_confirmed": false,
+  "board_source": "CoryDoraV2.kicad_pcb",
+  "board_sha256": "3e3ce126e095bfd9ff708d0ae42559b76abd03e52afc7cb37ffb85f7382c7704"
+}

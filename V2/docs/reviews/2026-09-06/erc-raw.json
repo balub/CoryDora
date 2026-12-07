@@ -1,0 +1,1093 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-06T13:20:37",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.1",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/25b15ccf-5658-4325-b460-739dbb3cdc94",
+            "violations": [
+                {
+                    "description": "Netclass differential is not defined",
+                    "items": [
+                        {
+                            "description": "Directive Label [Net Class differential]",
+                            "pos": {
+                                "x": 0.635,
+                                "y": 0.4318
+                            },
+                            "uuid": "cc15aa72-9b6c-4cf7-a25f-b34ff8945b57"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "undefined_netclass"
+                },
+                {
+                    "description": "Netclass differential is not defined",
+                    "items": [
+                        {
+                            "description": "Directive Label [Net Class differential]",
+                            "pos": {
+                                "x": 0.635,
+                                "y": 0.4826
+                            },
+                            "uuid": "fa1ba0be-e673-4ef6-a0f3-278a6ec6e8cd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "undefined_netclass"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 2 [P1.11, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.0033
+                            },
+                            "uuid": "bae85c44-3c78-45b3-9eb4-24ce46440d17"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 3 [P1.10, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.0287
+                            },
+                            "uuid": "62d37514-1d69-4e9b-8862-99dab9de7cad"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 4 [P1.13, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.0541
+                            },
+                            "uuid": "8db1ecd8-6940-414f-9b66-9cd7928cabc4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 5 [P1.15, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.0795
+                            },
+                            "uuid": "08372192-9a9a-4fb0-a79d-b60771adbebf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 6 [P0.03, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.1049
+                            },
+                            "uuid": "8d37627b-5d65-4003-8075-6e244102878b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 7 [P0.02, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.1303
+                            },
+                            "uuid": "db428bb4-7a01-42f2-aa93-ee0074305b37"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 8 [P0.28, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.1557
+                            },
+                            "uuid": "366440ab-5605-41d5-80ba-671437b14922"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 9 [P0.29, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.1811
+                            },
+                            "uuid": "51ce0077-69bd-4814-875f-06daf80c39f0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 10 [P0.31, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.2065
+                            },
+                            "uuid": "50d43504-179a-4b98-9483-a23fd45414d0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 11 [P0.30, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.2319
+                            },
+                            "uuid": "2d66053c-95fd-467d-8d08-74451407c3d5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 12 [P0.04, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.2573
+                            },
+                            "uuid": "fd89bc9b-dc6d-4203-a9d3-400d9eb70eea"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 13 [P0.05, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.2827
+                            },
+                            "uuid": "148defa7-1984-457a-89e0-fd5dcdbbb963"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 15 [P0.07, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.3335
+                            },
+                            "uuid": "4ca779a4-c297-43bb-88ac-8dc12eb23a70"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 16 [P1.09, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.3589
+                            },
+                            "uuid": "127ff4b1-ff68-4234-8ff2-3dee9d74486e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 17 [P0.12, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.3843
+                            },
+                            "uuid": "16425067-eb00-429f-ab86-8080662d6765"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 18 [P0.23, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.4097
+                            },
+                            "uuid": "a146fe7e-4f62-4558-8a38-3cee424f4f4d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 55 [P0.16, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 0.9779
+                            },
+                            "uuid": "a46052b7-f9bf-42ce-8995-1d3e802a1d9e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 54 [P0.13, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.0033
+                            },
+                            "uuid": "fa0206cd-7656-4095-9e6e-533d876ceabf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 53 [P0.14, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.0287
+                            },
+                            "uuid": "3dea792e-dbf8-4f9d-8d73-c66fc246c36d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 52 [P0.15, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.0541
+                            },
+                            "uuid": "885b4ec2-42dc-467d-9c79-32e3d1065752"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 51 [P0.17, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.0795
+                            },
+                            "uuid": "bd8d72a5-c087-46ab-8569-0667038de010"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 50 [P0.20, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.1049
+                            },
+                            "uuid": "af1e7297-6088-4cc8-91af-164ab5841e64"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 49 [P0.24, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.1303
+                            },
+                            "uuid": "cc90d3e9-9bb0-4891-b60b-c02483edd58b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 19 [P0.21, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.5207,
+                                "y": 1.4859
+                            },
+                            "uuid": "7cabfe8c-9b56-477f-9b77-cce325c5f638"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 20 [P0.19, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.5461,
+                                "y": 1.4859
+                            },
+                            "uuid": "eddb258c-7678-4997-ac58-164e85f9f218"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 48 [P1.05, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.1557
+                            },
+                            "uuid": "fb734634-f144-4d9d-b78b-0d723e8bc01b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 47 [P1.07, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.1811
+                            },
+                            "uuid": "fb88d0cd-7826-4e2b-b298-09a757f1c04b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 46 [P0.26, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.2065
+                            },
+                            "uuid": "f63a3d77-358e-4140-96e0-7caa9a9d5317"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 26 [P0.22, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.6985,
+                                "y": 1.4859
+                            },
+                            "uuid": "a292d3b5-f587-4832-900f-0046d513e45c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 45 [P0.06, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.2319
+                            },
+                            "uuid": "d29614b0-1f3e-4611-be80-4edc7e95c51c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 27 [P1.00, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.7239,
+                                "y": 1.4859
+                            },
+                            "uuid": "817131aa-66dd-4f18-87ad-a0f001018ab5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 28 [P1.03, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.7493,
+                                "y": 1.4859
+                            },
+                            "uuid": "435a6d2b-1815-46a3-bcc6-f1ab0c421c43"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 44 [P0.08, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.2573
+                            },
+                            "uuid": "2577aa64-8898-495f-8e65-c783f7dfa596"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 29 [P1.01, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.7747,
+                                "y": 1.4859
+                            },
+                            "uuid": "5a7f74e9-3139-4ebb-8d39-d4b22e1df4e5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 43 [P0.27, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.2827
+                            },
+                            "uuid": "fb292b54-d195-47a2-9993-da6a3f052126"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 30 [P1.02, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.8001,
+                                "y": 1.4859
+                            },
+                            "uuid": "363c418a-061b-4173-a622-232a29b3df44"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 42 [P1.08, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.3081
+                            },
+                            "uuid": "1733dbae-9775-480d-9429-b7f8df0d5fd5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 41 [P0.11, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.3335
+                            },
+                            "uuid": "b5182b2d-1e85-4a7f-899c-2f51ca557c8f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 33 [P1.04, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.8763,
+                                "y": 1.4859
+                            },
+                            "uuid": "124201f8-b399-4e89-bc05-4915c1311577"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 34 [P1.06, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.9017,
+                                "y": 1.4859
+                            },
+                            "uuid": "416509f2-7fe8-4ed6-a1d7-614f52f00a8e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 40 [P0.25, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.3589
+                            },
+                            "uuid": "45ec675b-24ea-4446-9977-1ea18557ba3d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 35 [P0.09, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.9271,
+                                "y": 1.4859
+                            },
+                            "uuid": "7a765c9e-fa34-483c-b8be-db610ddb3936"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 39 [P1.12, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.3843
+                            },
+                            "uuid": "c3daf446-3798-4dd0-91ec-a2417aa5143a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 36 [P0.10, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.9525,
+                                "y": 1.4859
+                            },
+                            "uuid": "b0d3a71e-bbca-41a8-8ba5-256af12a9724"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 38 [P1.14, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.4097
+                            },
+                            "uuid": "763bf79c-d324-42c5-8551-a18b15e3c635"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pins of type Power output and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG06 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 2.5654,
+                                "y": 0.2413
+                            },
+                            "uuid": "15f3ff98-9c45-4f2a-a057-82b4537e7d53"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 5 [VOUT, Power output, Line]",
+                            "pos": {
+                                "x": 1.8669,
+                                "y": 1.0033
+                            },
+                            "uuid": "c5463e4d-61c6-4cd3-8673-300bab9ce581"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Power output and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG03 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 2.667,
+                                "y": 0.2413
+                            },
+                            "uuid": "5544fe5e-4ee8-4d01-8ee1-31a24780459f"
+                        },
+                        {
+                            "description": "Symbol U1 Pin 2 [BAT, Power output, Line]",
+                            "pos": {
+                                "x": 2.4384,
+                                "y": 0.508
+                            },
+                            "uuid": "6f427a63-800c-43a6-aa4a-1b2e95f8b885"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Symbol 'USB_C_Receptacle_USB2.0_16P' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [USB_C_Receptacle_USB2.0_16P]",
+                            "pos": {
+                                "x": 0.3302,
+                                "y": 0.4445
+                            },
+                            "uuid": "8bcc5013-0a7e-4889-830f-18c91a66e107"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'RES 0.1W 0603'",
+                    "items": [
+                        {
+                            "description": "Symbol R11 [5K1]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 0.3429
+                            },
+                            "uuid": "5f6a269c-1638-4465-9074-045e78ee22b9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'RES 0.1W 0603'",
+                    "items": [
+                        {
+                            "description": "Symbol R12 [5K1]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 0.3683
+                            },
+                            "uuid": "f64e10a3-8a5b-4ea8-b639-369df6b1175d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Both DD- and USB_D+ are attached to the same items; DD- will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Label 'DD-'",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 0.4826
+                            },
+                            "uuid": "d6db45f9-23b5-47ef-bc02-94d42cc74603"
+                        },
+                        {
+                            "description": "Label 'USB_D+'",
+                            "pos": {
+                                "x": 0.5842,
+                                "y": 0.4826
+                            },
+                            "uuid": "04a107d8-d855-4dd8-ba86-e417633a5db6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "description": "Both DD+ and USB_D- are attached to the same items; DD+ will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Label 'DD+'",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 0.4318
+                            },
+                            "uuid": "686eb384-88ee-4720-90eb-dab6f61c3703"
+                        },
+                        {
+                            "description": "Label 'USB_D-'",
+                            "pos": {
+                                "x": 0.6604,
+                                "y": 0.4318
+                            },
+                            "uuid": "1503850c-59d7-45da-86e2-91b225d7fb0b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 1 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 0.9779
+                            },
+                            "uuid": "2afe2f92-90c1-4d71-8c11-c86c1a330082"
+                        },
+                        {
+                            "description": "Symbol #PWR025 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.3175,
+                                "y": 0.9398
+                            },
+                            "uuid": "cef9d903-2bb1-4e0a-8a6c-9b67fcd006dd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'ISC-nRF52840-MODULE-F'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [ISC-nRF52840-MODULE]",
+                            "pos": {
+                                "x": 0.7366,
+                                "y": 1.0541
+                            },
+                            "uuid": "d7c52065-fa94-41ff-a1b0-a129837ccf23"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Pins of type Unspecified and Bidirectional are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 23 [D-, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.6223,
+                                "y": 1.4859
+                            },
+                            "uuid": "a3856de9-4218-4dde-a278-9b1f8697c26d"
+                        },
+                        {
+                            "description": "Symbol J4 Pin B7 [D-, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 0.4445
+                            },
+                            "uuid": "ffa4d5bd-ab65-4508-86ca-e98cb08337ee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Bidirectional are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 24 [D+, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.6477,
+                                "y": 1.4859
+                            },
+                            "uuid": "fc4962c4-5a60-4ee6-b6b6-9e64f9e2cc00"
+                        },
+                        {
+                            "description": "Symbol J4 Pin B6 [D+, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 0.4953
+                            },
+                            "uuid": "8e6d7939-a15c-4378-82dc-90a9b79355f0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 25 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.6731,
+                                "y": 1.4859
+                            },
+                            "uuid": "f86c4374-7a5a-4eb0-83c4-6ca7bc6d1d17"
+                        },
+                        {
+                            "description": "Symbol #PWR031 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.6985,
+                                "y": 1.5494
+                            },
+                            "uuid": "9a21ed34-db49-45d3-b986-8303f935377a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 37 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.9779,
+                                "y": 1.4859
+                            },
+                            "uuid": "0f4934ab-09fa-4c78-978a-107d83f1eb05"
+                        },
+                        {
+                            "description": "Symbol #PWR032 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.9779,
+                                "y": 1.5494
+                            },
+                            "uuid": "cf8aef7c-bf74-42cc-af18-c3ed340d9d49"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'D1/BATT_MSR'",
+                            "pos": {
+                                "x": 2.1717,
+                                "y": 1.0668
+                            },
+                            "uuid": "125bac4b-3efd-4396-871a-e68b6be0a5d9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Symbol 'SolderJumper_2_Open' doesn't match copy in library 'Jumper'",
+                    "items": [
+                        {
+                            "description": "Symbol JP1 [SolderJumper_2_Open]",
+                            "pos": {
+                                "x": 2.3241,
+                                "y": 1.0668
+                            },
+                            "uuid": "5b1d82b3-7d5e-48a9-9ca6-7bb123eca753"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'RES 0.1W 0603'",
+                    "items": [
+                        {
+                            "description": "Symbol R16 [200K]",
+                            "pos": {
+                                "x": 2.4003,
+                                "y": 0.9906
+                            },
+                            "uuid": "10dcc46c-1e53-436e-aa05-3a9f7c073381"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'RES 0.1W 0603'",
+                    "items": [
+                        {
+                            "description": "Symbol R17 [200K]",
+                            "pos": {
+                                "x": 2.4003,
+                                "y": 1.1557
+                            },
+                            "uuid": "49c14801-84e7-4d65-a5b4-7b328e72b7e9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Both +BATT and Bat_PWR are attached to the same items; +BATT will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR042 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 2.4003,
+                                "y": 0.9144
+                            },
+                            "uuid": "d2f7a155-3cb6-4ed5-9d90-c51fbaab3d51"
+                        },
+                        {
+                            "description": "Label 'Bat_PWR'",
+                            "pos": {
+                                "x": 2.667,
+                                "y": 1.016
+                            },
+                            "uuid": "8c91923b-f34f-4bdf-b9b2-f67aba35216d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                }
+            ]
+        }
+    ],
+    "source": "CoryDoraV2.kicad_sch"
+}

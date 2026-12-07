@@ -1,0 +1,77 @@
+{
+  "status": "Engineering concept, battery and purchased controls not specified",
+  "pcb_body_count": 373,
+  "parts": [
+    {
+      "name": "01 Removable base",
+      "z_mm": [
+        -15,
+        -12
+      ],
+      "volume_mm3": 22837.743426734432
+    },
+    {
+      "name": "02 Bonded ring A",
+      "z_mm": [
+        -12,
+        -9
+      ],
+      "volume_mm3": 6105.854053870254
+    },
+    {
+      "name": "03 Bonded ring B",
+      "z_mm": [
+        -9,
+        -6
+      ],
+      "volume_mm3": 6105.854053870254
+    },
+    {
+      "name": "04 Bonded ring C - USB",
+      "z_mm": [
+        -6,
+        -3
+      ],
+      "volume_mm3": 5841.254053870256
+    },
+    {
+      "name": "05 Bonded ring D - USB",
+      "z_mm": [
+        -3,
+        0
+      ],
+      "volume_mm3": 5841.254053870256
+    },
+    {
+      "name": "06 Bonded ring E - captive nuts",
+      "z_mm": [
+        0,
+        3
+      ],
+      "volume_mm3": 5703.387058332599
+    },
+    {
+      "name": "07 Satin faceplate",
+      "z_mm": [
+        3,
+        6
+      ],
+      "volume_mm3": 17236.07572093052
+    }
+  ],
+  "collisions": [],
+  "exports": {
+    "assembled_f3d": true,
+    "assembled_step": true,
+    "exploded_f3d": true,
+    "exploded_step": true
+  },
+  "faceplate_secondary_operation": "Two diameter 1.8mm blind underside reliefs, 0.8mm deep, at PCB coordinates X169 Y101.125 and Y103.125 for supplied JST leads. Not in laser outline.",
+  "keycap_display_clearance": "Concept cap bottoms Z9.5; 3.5mm to face at rest. Actual keycap stem attachment, travel and knob retention not specified.",
+  "battery_envelope_mm": [
+    40,
+    30,
+    5
+  ],
+  "battery_confirmed": false
+}

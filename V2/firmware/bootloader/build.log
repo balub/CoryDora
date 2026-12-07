@@ -1,0 +1,56 @@
+CC dfu_ble_svc.c
+CC dfu_init.c
+CC flash_nrf5x.c
+CC main.c
+CC screen.c
+CC images.c
+CC boards.c
+CC nrfx_power.c
+CC nrfx_nvmc.c
+CC system_nrf52840.c
+CC bootloader.c
+CC bootloader_settings.c
+CC bootloader_util.c
+CC dfu_transport_serial.c
+CC dfu_transport_ble.c
+CC dfu_single_bank.c
+CC ble_dfu.c
+CC ble_dis.c
+CC pstorage_raw.c
+CC app_timer.c
+CC app_scheduler.c
+CC app_error.c
+CC app_util_platform.c
+CC crc16.c
+CC hci_mem_pool.c
+CC hci_slip.c
+CC hci_transport.c
+CC nrf_assert.c
+CC pinconfig.c
+CC msc_uf2.c
+CC usb_desc.c
+CC usb.c
+CC ghostfat.c
+CC dcd_nrf5x.c
+CC tusb_fifo.c
+CC usbd.c
+CC usbd_control.c
+CC cdc_device.c
+CC msc_device.c
+CC tusb.c
+AS gcc_startup_nrf52840.S
+LD corydora_v2_bootloader-0.9.2-corydora-v2.1.out
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       32176 B        38 KB     82.69%
+BOOTLOADER_CONFIG:          88 B         2 KB      4.30%
+ MBR_PARAMS_PAGE:          0 GB         4 KB      0.00%
+BOOTLOADER_SETTINGS:          4 KB         4 KB    100.00%
+             RAM:       20164 B       224 KB      8.79%
+       DBL_RESET:          0 GB          4 B      0.00%
+          NOINIT:          62 B        128 B     48.44%
+ UICR_BOOTLOADER:           4 B          4 B    100.00%
+UICR_MBR_PARAM_PAGE:           4 B          4 B    100.00%
+   text	   data	    bss	    dec	    hex	filename
+  32264	   1748	  22582	  56594	   dd12	_build/build-corydora_v2/corydora_v2_bootloader-0.9.2-corydora-v2.1.out
+Create corydora_v2_bootloader-0.9.2-corydora-v2.1.hex
+Create corydora_v2_bootloader-0.9.2-corydora-v2.1_s140_6.1.1.hex

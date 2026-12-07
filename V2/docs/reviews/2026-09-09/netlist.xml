@@ -1,0 +1,1640 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/balubabu/projects/hardware/CoryDora/V2/CoryDoraV2.kicad_sch</source>
+    <date>2026-09-09T00:19:22</date>
+    <tool>Eeschema 10.0.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>CoryDoraV2.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>C</value>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b34ed1c6-612f-427f-821d-ba605b70b5a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>0.1uf</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6eb3d050-7775-41d6-9e91-f9290a7846fe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>10UF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>15d5cfb7-5c5d-4017-a32f-f01250a2241f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>1uf</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ffe26124-1d9b-4e34-8dc9-aa32114e7e5e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>1uf</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>15000e0b-6d84-4865-bd0f-1882bb0ebd27</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>10uf</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb0072c5-183d-418b-b2e0-9e5b913eedf5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>LED</value>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4c12e344-1b10-4a6d-a9b8-e43b16fb9286</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>Polyfuse</value>
+      <footprint>Fuse:Fuse_0805_2012Metric</footprint>
+      <description>Resettable fuse, polymeric positive temperature coefficient, small symbol</description>
+      <fields>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Fuse:Fuse_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="Polyfuse_Small" description="Resettable fuse, polymeric positive temperature coefficient, small symbol"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="resettable fuse PTC PPTC polyfuse polyswitch"/>
+      <property name="ki_fp_filters" value="*polyfuse* *PTC*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a1705d1-e418-49b2-9b31-17b6d5c00f09</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>USB_C</value>
+      <footprint>Connector_USB:USB_C_Receptacle_Palconn_UTC16-G</footprint>
+      <datasheet>Description CONN RCP USB2.0 TYP C 24P SMD RA 0 0 Center Center 0 0  MP USB4105-GF-A 0 0 Center Center 0 0  Vendor 1 https://www.digikey.in/en/products/detail/gct/USB4105-GF-A/11198441 0 0 Center Center 0 0  Vendor 2 https://www.mouser.com/ProductDetail/GCT/USB4105-GF-A-120?qs=QNEnbhJQKva%252bjxw%2FpEjDhQ%3D%3D 0 0 Center Center 0 0  Vendor 3 https://item.szlcsc.com/3542626.html?lcsc_vid=ElQMU1JRFFdYXgdXEgRaAVJQTgMLBABQTgAKUAYAFFExVlNTRVNfUF1QQVNbVTsOAxUeFF5JWBYZEEoEHg8JSQcJGk4%3D 0 0 Center Center 0 0</datasheet>
+      <description>CONN RCP USB2.0 TYP C 24P SMD RA</description>
+      <fields>
+        <field name="MP">USB4105-GF-A</field>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_Palconn_UTC16-G</field>
+        <field name="Datasheet">Description CONN RCP USB2.0 TYP C 24P SMD RA 0 0 Center Center 0 0  MP USB4105-GF-A 0 0 Center Center 0 0  Vendor 1 https://www.digikey.in/en/products/detail/gct/USB4105-GF-A/11198441 0 0 Center Center 0 0  Vendor 2 https://www.mouser.com/ProductDetail/GCT/USB4105-GF-A-120?qs=QNEnbhJQKva%252bjxw%2FpEjDhQ%3D%3D 0 0 Center Center 0 0  Vendor 3 https://item.szlcsc.com/3542626.html?lcsc_vid=ElQMU1JRFFdYXgdXEgRaAVJQTgMLBABQTgAKUAYAFFExVlNTRVNfUF1QQVNbVTsOAxUeFF5JWBYZEEoEHg8JSQcJGk4%3D 0 0 Center Center 0 0</field>
+        <field name="Description">CONN RCP USB2.0 TYP C 24P SMD RA</field>
+      </fields>
+      <libsource lib="Connector" part="USB_C_Receptacle_USB2.0_16P" description="USB 2.0-only 16P Type-C Receptacle connector"/>
+      <property name="MP" value="USB4105-GF-A"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="usb universal serial bus type-C USB2.0"/>
+      <property name="ki_fp_filters" value="USB*C*Receptacle*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8bcc5013-0a7e-4889-830f-18c91a66e107</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="S1"/>
+            <pin num="A1"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B12"/>
+            <pin num="A4"/>
+            <pin num="A9"/>
+            <pin num="B4"/>
+            <pin num="B9"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A7"/>
+            <pin num="B7"/>
+            <pin num="A6"/>
+            <pin num="B6"/>
+            <pin num="A8"/>
+            <pin num="B8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>Battery Connector</value>
+      <footprint>Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</footprint>
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a0488eb8-78b7-4a46-88a9-208c44a23940</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP1">
+      <value>SolderJumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm</footprint>
+      <description>Solder Jumper, 2-pole, open</description>
+      <fields>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Solder Jumper, 2-pole, open</field>
+      </fields>
+      <libsource lib="Jumper" part="SolderJumper_2_Open" description="Solder Jumper, 2-pole, open"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="solder jumper SPST"/>
+      <property name="ki_fp_filters" value="SolderJumper*Open*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b1d82b3-7d5e-48a9-9ca6-7bb123eca753</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>3.09K</value>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dfa0bf1b-4d4d-4487-b39b-4632c0c4dc82</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>1.98K</value>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7b9a295-b5d4-44d7-ada1-fe4d4c653f34</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10K</value>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1d8b68bf-faea-4ab1-b0ee-fbfc66a93b1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10K</value>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bf6f28c7-067c-42b3-b2f9-3e7c6e5b5639</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>5K1</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>RES 5.1K OHM 5% 1/10W 0603</description>
+      <fields>
+        <field name="MP">RC0603JR-105K1L</field>
+        <field name="PACKAGE">0603</field>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">RES 5.1K OHM 5% 1/10W 0603</field>
+      </fields>
+      <libsource lib="RES 0.1W 0603" part="5K1" description="RES 5.1K OHM 5% 1/10W 0603"/>
+      <property name="MP" value="RC0603JR-105K1L"/>
+      <property name="PACKAGE" value="0603"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5f6a269c-1638-4465-9074-045e78ee22b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>5K1</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>RES 5.1K OHM 5% 1/10W 0603</description>
+      <fields>
+        <field name="MP">RC0603JR-105K1L</field>
+        <field name="PACKAGE">0603</field>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">RES 5.1K OHM 5% 1/10W 0603</field>
+      </fields>
+      <libsource lib="RES 0.1W 0603" part="5K1" description="RES 5.1K OHM 5% 1/10W 0603"/>
+      <property name="MP" value="RC0603JR-105K1L"/>
+      <property name="PACKAGE" value="0603"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f64e10a3-8a5b-4ea8-b639-369df6b1175d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>200K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>RES 200K OHM 5% 1/10W 0603</description>
+      <fields>
+        <field name="MP">RC0603JR-10200KL</field>
+        <field name="PACKAGE">0603</field>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">RES 200K OHM 5% 1/10W 0603</field>
+      </fields>
+      <libsource lib="RES 0.1W 0603" part="200K" description="RES 200K OHM 5% 1/10W 0603"/>
+      <property name="MP" value="RC0603JR-10200KL"/>
+      <property name="PACKAGE" value="0603"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10dcc46c-1e53-436e-aa05-3a9f7c073381</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>200K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>RES 200K OHM 5% 1/10W 0603</description>
+      <fields>
+        <field name="MP">RC0603JR-10200KL</field>
+        <field name="PACKAGE">0603</field>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">RES 200K OHM 5% 1/10W 0603</field>
+      </fields>
+      <libsource lib="RES 0.1W 0603" part="200K" description="RES 200K OHM 5% 1/10W 0603"/>
+      <property name="MP" value="RC0603JR-10200KL"/>
+      <property name="PACKAGE" value="0603"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49c14801-84e7-4d65-a5b4-7b328e72b7e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>TestPoint</value>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ebc8dc8-231c-4772-bafc-fa22d1fad185</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>TestPoint</value>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25c62030-9dc1-4d1e-9028-2342bd2a80c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>TestPoint</value>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fd666477-89c1-4f0b-8185-da5d70aa43e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>TestPoint</value>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2deb3b66-c416-4900-a847-b7a376ff7468</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>TestPoint</value>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>82772040-2aad-4a18-9117-c37157651562</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>BQ24075RGT</value>
+      <footprint>Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/bq24075.pdf</datasheet>
+      <description>USB-Friendly Li-Ion Battery Charger and Power-Path Management, VQFN-16</description>
+      <fields>
+        <field name="Footprint">Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/bq24075.pdf</field>
+        <field name="Description">USB-Friendly Li-Ion Battery Charger and Power-Path Management, VQFN-16</field>
+      </fields>
+      <libsource lib="Battery_Management" part="BQ24075RGT" description="USB-Friendly Li-Ion Battery Charger and Power-Path Management, VQFN-16"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="USB Charger"/>
+      <property name="ki_fp_filters" value="VQFN*1EP*3x3mm*P0.5mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f5a3c81c-4234-40ef-96c9-29fc98f380c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="15"/>
+            <pin num="4"/>
+            <pin num="14"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="12"/>
+            <pin num="16"/>
+            <pin num="13"/>
+            <pin num="8"/>
+            <pin num="17"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="7"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>~</value>
+      <footprint>ISC-nRF52840-MODULE-F:ISC-nRF52840-MODULE-F</footprint>
+      <fields>
+        <field name="Footprint">ISC-nRF52840-MODULE-F:ISC-nRF52840-MODULE-F</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ISC-nRF52840-MODULE" part="ISC-nRF52840-MODULE" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7c52065-fa94-41ff-a1b0-a129837ccf23</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="55"/>
+            <pin num="54"/>
+            <pin num="53"/>
+            <pin num="52"/>
+            <pin num="51"/>
+            <pin num="50"/>
+            <pin num="49"/>
+            <pin num="48"/>
+            <pin num="47"/>
+            <pin num="46"/>
+            <pin num="45"/>
+            <pin num="44"/>
+            <pin num="43"/>
+            <pin num="42"/>
+            <pin num="41"/>
+            <pin num="40"/>
+            <pin num="39"/>
+            <pin num="38"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>AP2112K-3.3</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/AP2112.pdf</datasheet>
+      <description>IC REG LINEAR 3.3V 600MA SOT-25</description>
+      <fields>
+        <field name="MP">AP2112K-3.3TRG1</field>
+        <field name="AliExpress"/>
+        <field name="Digikey"/>
+        <field name="Manufacturer_Name_1"/>
+        <field name="Manufacturer_Part_Number_1"/>
+        <field name="Mouser"/>
+        <field name="VENDOR 4"/>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/AP2112.pdf</field>
+        <field name="Description">IC REG LINEAR 3.3V 600MA SOT-25</field>
+      </fields>
+      <libsource lib="Regulator_Linear" part="AP2112K-3.3" description="600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"/>
+      <property name="MP" value="AP2112K-3.3TRG1"/>
+      <property name="AliExpress" value=""/>
+      <property name="Digikey" value=""/>
+      <property name="Manufacturer_Name_1" value=""/>
+      <property name="Manufacturer_Part_Number_1" value=""/>
+      <property name="Mouser" value=""/>
+      <property name="VENDOR 4" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="linear regulator ldo fixed positive"/>
+      <property name="ki_fp_filters" value="SOT?23?5*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>89cf705c-9680-4c9b-8712-952136fe5950</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>USBLC6-2SC6</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="MPN">USBLC6-2SC6</field>
+        <field name="Manufacturer">STMicroelectronics</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power_Protection" part="USBLC6-2SC6" description="Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"/>
+      <property name="MPN" value="USBLC6-2SC6"/>
+      <property name="Manufacturer" value="STMicroelectronics"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CoryDoraV2.kicad_sch"/>
+      <property name="ki_keywords" value="usb ethernet video"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e38f6853-d24f-4d03-af90-6d7d3fcdc058</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Battery_Management" part="BQ24075RGT">
+      <description>USB-Friendly Li-Ion Battery Charger and Power-Path Management, VQFN-16</description>
+      <docs>http://www.ti.com/lit/ds/symlink/bq24075.pdf</docs>
+      <footprints>
+        <fp>VQFN*1EP*3x3mm*P0.5mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BQ24075RGT</field>
+        <field name="Footprint">Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/bq24075.pdf</field>
+        <field name="Description">USB-Friendly Li-Ion Battery Charger and Power-Path Management, VQFN-16</field>
+      </fields>
+      <pins>
+        <pin num="1" name="TS" type="passive"/>
+        <pin num="2" name="BAT" type="power_out"/>
+        <pin num="3" name="BAT" type="passive"/>
+        <pin num="4" name="~{CE}" type="input"/>
+        <pin num="5" name="EN2" type="input"/>
+        <pin num="6" name="EN1" type="input"/>
+        <pin num="7" name="~{PGOOD}" type="open_collector"/>
+        <pin num="8" name="VSS" type="power_in"/>
+        <pin num="9" name="~{CHG}" type="open_collector"/>
+        <pin num="10" name="OUT" type="power_out"/>
+        <pin num="11" name="OUT" type="passive"/>
+        <pin num="12" name="ILIM" type="passive"/>
+        <pin num="13" name="IN" type="power_in"/>
+        <pin num="14" name="TMR" type="input"/>
+        <pin num="15" name="SYSOFF" type="input"/>
+        <pin num="16" name="ISET" type="passive"/>
+        <pin num="17" name="VSS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="USB_C_Receptacle_USB2.0_16P">
+      <description>USB 2.0-only 16P Type-C Receptacle connector</description>
+      <docs>https://www.usb.org/sites/default/files/documents/usb_type-c.zip</docs>
+      <footprints>
+        <fp>USB*C*Receptacle*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C_Receptacle_USB2.0_16P</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.usb.org/sites/default/files/documents/usb_type-c.zip</field>
+        <field name="Description">USB 2.0-only 16P Type-C Receptacle connector</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="bidirectional"/>
+        <pin num="A6" name="D+" type="bidirectional"/>
+        <pin num="A7" name="D-" type="bidirectional"/>
+        <pin num="A8" name="SBU1" type="bidirectional"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="bidirectional"/>
+        <pin num="B6" name="D+" type="bidirectional"/>
+        <pin num="B7" name="D-" type="bidirectional"/>
+        <pin num="B8" name="SBU2" type="bidirectional"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="S1" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Polyfuse_Small">
+      <description>Resettable fuse, polymeric positive temperature coefficient, small symbol</description>
+      <footprints>
+        <fp>*polyfuse*</fp>
+        <fp>*PTC*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Polyfuse_Small</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient, small symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ISC-nRF52840-MODULE" part="ISC-nRF52840-MODULE">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint">ISC-nRF52840-MODULE-F:ISC-nRF52840-MODULE-F</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="unspecified"/>
+        <pin num="2" name="P1.11" type="bidirectional"/>
+        <pin num="3" name="P1.10" type="bidirectional"/>
+        <pin num="4" name="P1.13" type="bidirectional"/>
+        <pin num="5" name="P1.15" type="bidirectional"/>
+        <pin num="6" name="P0.03" type="bidirectional"/>
+        <pin num="7" name="P0.02" type="bidirectional"/>
+        <pin num="8" name="P0.28" type="bidirectional"/>
+        <pin num="9" name="P0.29" type="bidirectional"/>
+        <pin num="10" name="P0.31" type="bidirectional"/>
+        <pin num="11" name="P0.30" type="bidirectional"/>
+        <pin num="12" name="P0.04" type="bidirectional"/>
+        <pin num="13" name="P0.05" type="bidirectional"/>
+        <pin num="14" name="VDD_NRF" type="power_in"/>
+        <pin num="15" name="P0.07" type="bidirectional"/>
+        <pin num="16" name="P1.09" type="bidirectional"/>
+        <pin num="17" name="P0.12" type="bidirectional"/>
+        <pin num="18" name="P0.23" type="bidirectional"/>
+        <pin num="19" name="P0.21" type="bidirectional"/>
+        <pin num="20" name="P0.19" type="bidirectional"/>
+        <pin num="21" name="P0.18" type="bidirectional"/>
+        <pin num="22" name="VBUS" type="power_in"/>
+        <pin num="23" name="D-" type="unspecified"/>
+        <pin num="24" name="D+" type="unspecified"/>
+        <pin num="25" name="GND" type="unspecified"/>
+        <pin num="26" name="P0.22" type="bidirectional"/>
+        <pin num="27" name="P1.00" type="bidirectional"/>
+        <pin num="28" name="P1.03" type="bidirectional"/>
+        <pin num="29" name="P1.01" type="bidirectional"/>
+        <pin num="30" name="P1.02" type="bidirectional"/>
+        <pin num="31" name="SWDCLK" type="bidirectional"/>
+        <pin num="32" name="SWDIO" type="bidirectional"/>
+        <pin num="33" name="P1.04" type="bidirectional"/>
+        <pin num="34" name="P1.06" type="bidirectional"/>
+        <pin num="35" name="P0.09" type="bidirectional"/>
+        <pin num="36" name="P0.10" type="bidirectional"/>
+        <pin num="37" name="GND" type="unspecified"/>
+        <pin num="38" name="P1.14" type="bidirectional"/>
+        <pin num="39" name="P1.12" type="bidirectional"/>
+        <pin num="40" name="P0.25" type="bidirectional"/>
+        <pin num="41" name="P0.11" type="bidirectional"/>
+        <pin num="42" name="P1.08" type="bidirectional"/>
+        <pin num="43" name="P0.27" type="bidirectional"/>
+        <pin num="44" name="P0.08" type="bidirectional"/>
+        <pin num="45" name="P0.06" type="bidirectional"/>
+        <pin num="46" name="P0.26" type="bidirectional"/>
+        <pin num="47" name="P1.07" type="bidirectional"/>
+        <pin num="48" name="P1.05" type="bidirectional"/>
+        <pin num="49" name="P0.24" type="bidirectional"/>
+        <pin num="50" name="P0.20" type="bidirectional"/>
+        <pin num="51" name="P0.17" type="bidirectional"/>
+        <pin num="52" name="P0.15" type="bidirectional"/>
+        <pin num="53" name="P0.14" type="bidirectional"/>
+        <pin num="54" name="P0.13" type="bidirectional"/>
+        <pin num="55" name="P0.16" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="Jumper" part="SolderJumper_2_Open">
+      <description>Solder Jumper, 2-pole, open</description>
+      <footprints>
+        <fp>SolderJumper*Open*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">SolderJumper_2_Open</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Solder Jumper, 2-pole, open</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power_Protection" part="USBLC6-2SC6">
+      <description>Very low capacitance ESD protection diode, 2 data-line, SOT-23-6</description>
+      <docs>https://www.st.com/resource/en/datasheet/usblc6-2.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">USBLC6-2SC6</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/usblc6-2.pdf</field>
+        <field name="Description">Very low capacitance ESD protection diode, 2 data-line, SOT-23-6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="I/O1" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="I/O2" type="passive"/>
+        <pin num="4" name="I/O2" type="passive"/>
+        <pin num="5" name="VBUS" type="passive"/>
+        <pin num="6" name="I/O1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RES 0.1W 0603" part="200K">
+      <description>RES 200K OHM 5% 1/10W 0603</description>
+      <docs>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</docs>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">200K</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">RES 200K OHM 5% 1/10W 0603</field>
+        <field name="MP">RC0603JR-10200KL</field>
+        <field name="PACKAGE">0603</field>
+        <field name="Vendor 1">https://www.digikey.com/en/products/detail/yageo/RC0603JR-10200KL/17014167</field>
+        <field name="Vendor 3">https://item.szlcsc.com/21488341.html?lcsc_vid=QlgLU1ZVRlENAQBXT1EPUwAERwBXVFNXRgcPUQIDR1cxVlNTRldbVlRTRVVYXjsOAxUeFF5JWBYZEEoBGA4JCwFIFA4DSA%3D%3D</field>
+        <field name="Vendor 2">https://www.mouser.in/ProductDetail/YAGEO/RC0603JR-10200KL?qs=qpJ%252B%252B%252Bdg6p30SCfSSmjHEA%3D%3D&amp;srsltid=AfmBOoou4qGDtRafuigb0sGXSsTdxKZERIuHZfs2Pifvjdw_tB9eRvvq</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RES 0.1W 0603" part="5K1">
+      <description>RES 5.1K OHM 5% 1/10W 0603</description>
+      <docs>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</docs>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">5K1</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">RES 5.1K OHM 5% 1/10W 0603</field>
+        <field name="MP">RC0603JR-105K1L</field>
+        <field name="PACKAGE">0603</field>
+        <field name="Vendor 1">https://www.digikey.in/en/products/detail/yageo/RC0603JR-105K1L/14286802</field>
+        <field name="Vendor 2">https://www.mouser.in/ProductDetail/YAGEO/RC0603JR-10510KL?qs=qpJ%252B%252B%252Bdg6p225VCMt%252BJLDA%3D%3D&amp;srsltid=AfmBOoorSLXQqpGhDMG8Su6ux6Uunwu4ybe3a-BT5tl2dMbSarHjOzW4</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Linear" part="AP2112K-3.3">
+      <description>600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5</description>
+      <docs>https://www.diodes.com/assets/Datasheets/AP2112.pdf</docs>
+      <footprints>
+        <fp>SOT?23?5*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AP2112K-3.3</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/AP2112.pdf</field>
+        <field name="Description">600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="VOUT" type="power_out"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Battery_Management">
+      <uri>${KICAD10_SYMBOL_DIR}/Battery_Management.kicad_sym</uri>
+    </library>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="ISC-nRF52840-MODULE">
+      <uri>${KIPRJMOD}/electronics/libraries/footprints/vendor/ISC-nRF52840-A-S&amp;F/ISC-nRF52840-MODULE.kicad_sym</uri>
+    </library>
+    <library logical="Jumper">
+      <uri>${KICAD10_SYMBOL_DIR}/Jumper.kicad_sym</uri>
+    </library>
+    <library logical="Power_Protection">
+      <uri>${KICAD10_SYMBOL_DIR}/Power_Protection.kicad_sym</uri>
+    </library>
+    <library logical="Regulator_Linear">
+      <uri>${KICAD10_SYMBOL_DIR}/Regulator_Linear.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3.3V" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="14" pinfunction="VDD_NRF_14" pintype="power_in"/>
+      <node ref="U3" pin="5" pinfunction="VOUT_5" pintype="power_out"/>
+    </net>
+    <net code="2" name="+BATT" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="BAT_2" pintype="power_out"/>
+      <node ref="U1" pin="3" pinfunction="BAT_3" pintype="passive"/>
+    </net>
+    <net code="3" name="/BATT_SENSE" class="Default">
+      <node ref="JP1" pin="1" pinfunction="A_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/DD+" class="differential,Default">
+      <node ref="J4" pin="A7" pinfunction="D-_A7" pintype="bidirectional"/>
+      <node ref="J4" pin="B7" pinfunction="D-_B7" pintype="bidirectional"/>
+      <node ref="U2" pin="23" pinfunction="D-_23" pintype="unspecified"/>
+      <node ref="U4" pin="3" pinfunction="I/O2_3" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="I/O2_4" pintype="passive"/>
+    </net>
+    <net code="5" name="/DD-" class="differential,Default">
+      <node ref="J4" pin="A6" pinfunction="D+_A6" pintype="bidirectional"/>
+      <node ref="J4" pin="B6" pinfunction="D+_B6" pintype="bidirectional"/>
+      <node ref="U2" pin="24" pinfunction="D+_24" pintype="unspecified"/>
+      <node ref="U4" pin="1" pinfunction="I/O1_1" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="I/O1_6" pintype="passive"/>
+    </net>
+    <net code="6" name="GND" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="J4" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J4" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J4" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J4" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="TMR_14" pintype="input"/>
+      <node ref="U1" pin="15" pinfunction="SYSOFF_15" pintype="input"/>
+      <node ref="U1" pin="17" pinfunction="VSS_17" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="~{CE}_4" pintype="input"/>
+      <node ref="U1" pin="6" pinfunction="EN1_6" pintype="input"/>
+      <node ref="U1" pin="8" pinfunction="VSS_8" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="GND_1" pintype="unspecified"/>
+      <node ref="U2" pin="25" pinfunction="GND_25" pintype="unspecified"/>
+      <node ref="U2" pin="37" pinfunction="GND_37" pintype="unspecified"/>
+      <node ref="U3" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U4" pin="2" pinfunction="GND_2" pintype="passive"/>
+    </net>
+    <net code="7" name="Net-(C2-Pad1)" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J4" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J4" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J4" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J4" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+    </net>
+    <net code="8" name="Net-(D1-A)" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="9" name="Net-(D1-K)" class="Default">
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="~{CHG}_9" pintype="open_collector"/>
+    </net>
+    <net code="10" name="Net-(J4-CC1)" class="Default">
+      <node ref="J4" pin="A5" pinfunction="CC1_A5" pintype="bidirectional"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="Net-(J4-CC2)" class="Default">
+      <node ref="J4" pin="B5" pinfunction="CC2_B5" pintype="bidirectional"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="12" name="Net-(JP1-B)" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="JP1" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+    </net>
+    <net code="13" name="Net-(U1-ILIM)" class="Default">
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="ILIM_12" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(U1-ISET)" class="Default">
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="ISET_16" pintype="passive"/>
+    </net>
+    <net code="15" name="Net-(U1-TS)" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="TS_1" pintype="passive"/>
+    </net>
+    <net code="16" name="RESET" class="Default">
+      <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="21" pinfunction="P0.18_21" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="SWDCLK" class="Default">
+      <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="31" pinfunction="SWDCLK_31" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="SWDIO" class="Default">
+      <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="32" pinfunction="SWDIO_32" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="VBUS" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="IN_13" pintype="power_in"/>
+      <node ref="U2" pin="22" pinfunction="VBUS_22" pintype="power_in"/>
+      <node ref="U4" pin="5" pinfunction="VBUS_5" pintype="passive"/>
+    </net>
+    <net code="20" name="VSYS" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="OUT_10" pintype="power_out"/>
+      <node ref="U1" pin="11" pinfunction="OUT_11" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="EN2_5" pintype="input"/>
+      <node ref="U3" pin="1" pinfunction="VIN_1" pintype="power_in"/>
+      <node ref="U3" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="21" name="unconnected-(J4-SBU1-PadA8)" class="Default">
+      <node ref="J4" pin="A8" pinfunction="SBU1_A8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="22" name="unconnected-(J4-SBU2-PadB8)" class="Default">
+      <node ref="J4" pin="B8" pinfunction="SBU2_B8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="23" name="unconnected-(J4-SHIELD-PadS1)" class="Default">
+      <node ref="J4" pin="S1" pinfunction="SHIELD_S1" pintype="passive+no_connect"/>
+    </net>
+    <net code="24" name="unconnected-(U1-~{PGOOD}-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="~{PGOOD}_7" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="25" name="unconnected-(U2-P0.02-Pad7)" class="Default">
+      <node ref="U2" pin="7" pinfunction="P0.02_7" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="unconnected-(U2-P0.03-Pad6)" class="Default">
+      <node ref="U2" pin="6" pinfunction="P0.03_6" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="unconnected-(U2-P0.04-Pad12)" class="Default">
+      <node ref="U2" pin="12" pinfunction="P0.04_12" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="unconnected-(U2-P0.05-Pad13)" class="Default">
+      <node ref="U2" pin="13" pinfunction="P0.05_13" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="unconnected-(U2-P0.06-Pad45)" class="Default">
+      <node ref="U2" pin="45" pinfunction="P0.06_45" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="unconnected-(U2-P0.07-Pad15)" class="Default">
+      <node ref="U2" pin="15" pinfunction="P0.07_15" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="unconnected-(U2-P0.08-Pad44)" class="Default">
+      <node ref="U2" pin="44" pinfunction="P0.08_44" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="unconnected-(U2-P0.09-Pad35)" class="Default">
+      <node ref="U2" pin="35" pinfunction="P0.09_35" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="unconnected-(U2-P0.10-Pad36)" class="Default">
+      <node ref="U2" pin="36" pinfunction="P0.10_36" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="unconnected-(U2-P0.11-Pad41)" class="Default">
+      <node ref="U2" pin="41" pinfunction="P0.11_41" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="unconnected-(U2-P0.12-Pad17)" class="Default">
+      <node ref="U2" pin="17" pinfunction="P0.12_17" pintype="bidirectional"/>
+    </net>
+    <net code="36" name="unconnected-(U2-P0.13-Pad54)" class="Default">
+      <node ref="U2" pin="54" pinfunction="P0.13_54" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="unconnected-(U2-P0.14-Pad53)" class="Default">
+      <node ref="U2" pin="53" pinfunction="P0.14_53" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="unconnected-(U2-P0.15-Pad52)" class="Default">
+      <node ref="U2" pin="52" pinfunction="P0.15_52" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="unconnected-(U2-P0.16-Pad55)" class="Default">
+      <node ref="U2" pin="55" pinfunction="P0.16_55" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="unconnected-(U2-P0.17-Pad51)" class="Default">
+      <node ref="U2" pin="51" pinfunction="P0.17_51" pintype="bidirectional"/>
+    </net>
+    <net code="41" name="unconnected-(U2-P0.19-Pad20)" class="Default">
+      <node ref="U2" pin="20" pinfunction="P0.19_20" pintype="bidirectional"/>
+    </net>
+    <net code="42" name="unconnected-(U2-P0.20-Pad50)" class="Default">
+      <node ref="U2" pin="50" pinfunction="P0.20_50" pintype="bidirectional"/>
+    </net>
+    <net code="43" name="unconnected-(U2-P0.21-Pad19)" class="Default">
+      <node ref="U2" pin="19" pinfunction="P0.21_19" pintype="bidirectional"/>
+    </net>
+    <net code="44" name="unconnected-(U2-P0.22-Pad26)" class="Default">
+      <node ref="U2" pin="26" pinfunction="P0.22_26" pintype="bidirectional"/>
+    </net>
+    <net code="45" name="unconnected-(U2-P0.23-Pad18)" class="Default">
+      <node ref="U2" pin="18" pinfunction="P0.23_18" pintype="bidirectional"/>
+    </net>
+    <net code="46" name="unconnected-(U2-P0.24-Pad49)" class="Default">
+      <node ref="U2" pin="49" pinfunction="P0.24_49" pintype="bidirectional"/>
+    </net>
+    <net code="47" name="unconnected-(U2-P0.25-Pad40)" class="Default">
+      <node ref="U2" pin="40" pinfunction="P0.25_40" pintype="bidirectional"/>
+    </net>
+    <net code="48" name="unconnected-(U2-P0.26-Pad46)" class="Default">
+      <node ref="U2" pin="46" pinfunction="P0.26_46" pintype="bidirectional"/>
+    </net>
+    <net code="49" name="unconnected-(U2-P0.27-Pad43)" class="Default">
+      <node ref="U2" pin="43" pinfunction="P0.27_43" pintype="bidirectional"/>
+    </net>
+    <net code="50" name="unconnected-(U2-P0.28-Pad8)" class="Default">
+      <node ref="U2" pin="8" pinfunction="P0.28_8" pintype="bidirectional"/>
+    </net>
+    <net code="51" name="unconnected-(U2-P0.29-Pad9)" class="Default">
+      <node ref="U2" pin="9" pinfunction="P0.29_9" pintype="bidirectional"/>
+    </net>
+    <net code="52" name="unconnected-(U2-P0.30-Pad11)" class="Default">
+      <node ref="U2" pin="11" pinfunction="P0.30_11" pintype="bidirectional"/>
+    </net>
+    <net code="53" name="unconnected-(U2-P0.31-Pad10)" class="Default">
+      <node ref="U2" pin="10" pinfunction="P0.31_10" pintype="bidirectional"/>
+    </net>
+    <net code="54" name="unconnected-(U2-P1.00-Pad27)" class="Default">
+      <node ref="U2" pin="27" pinfunction="P1.00_27" pintype="bidirectional"/>
+    </net>
+    <net code="55" name="unconnected-(U2-P1.01-Pad29)" class="Default">
+      <node ref="U2" pin="29" pinfunction="P1.01_29" pintype="bidirectional"/>
+    </net>
+    <net code="56" name="unconnected-(U2-P1.02-Pad30)" class="Default">
+      <node ref="U2" pin="30" pinfunction="P1.02_30" pintype="bidirectional"/>
+    </net>
+    <net code="57" name="unconnected-(U2-P1.03-Pad28)" class="Default">
+      <node ref="U2" pin="28" pinfunction="P1.03_28" pintype="bidirectional"/>
+    </net>
+    <net code="58" name="unconnected-(U2-P1.04-Pad33)" class="Default">
+      <node ref="U2" pin="33" pinfunction="P1.04_33" pintype="bidirectional"/>
+    </net>
+    <net code="59" name="unconnected-(U2-P1.05-Pad48)" class="Default">
+      <node ref="U2" pin="48" pinfunction="P1.05_48" pintype="bidirectional"/>
+    </net>
+    <net code="60" name="unconnected-(U2-P1.06-Pad34)" class="Default">
+      <node ref="U2" pin="34" pinfunction="P1.06_34" pintype="bidirectional"/>
+    </net>
+    <net code="61" name="unconnected-(U2-P1.07-Pad47)" class="Default">
+      <node ref="U2" pin="47" pinfunction="P1.07_47" pintype="bidirectional"/>
+    </net>
+    <net code="62" name="unconnected-(U2-P1.08-Pad42)" class="Default">
+      <node ref="U2" pin="42" pinfunction="P1.08_42" pintype="bidirectional"/>
+    </net>
+    <net code="63" name="unconnected-(U2-P1.09-Pad16)" class="Default">
+      <node ref="U2" pin="16" pinfunction="P1.09_16" pintype="bidirectional"/>
+    </net>
+    <net code="64" name="unconnected-(U2-P1.10-Pad3)" class="Default">
+      <node ref="U2" pin="3" pinfunction="P1.10_3" pintype="bidirectional"/>
+    </net>
+    <net code="65" name="unconnected-(U2-P1.11-Pad2)" class="Default">
+      <node ref="U2" pin="2" pinfunction="P1.11_2" pintype="bidirectional"/>
+    </net>
+    <net code="66" name="unconnected-(U2-P1.12-Pad39)" class="Default">
+      <node ref="U2" pin="39" pinfunction="P1.12_39" pintype="bidirectional"/>
+    </net>
+    <net code="67" name="unconnected-(U2-P1.13-Pad4)" class="Default">
+      <node ref="U2" pin="4" pinfunction="P1.13_4" pintype="bidirectional"/>
+    </net>
+    <net code="68" name="unconnected-(U2-P1.14-Pad38)" class="Default">
+      <node ref="U2" pin="38" pinfunction="P1.14_38" pintype="bidirectional"/>
+    </net>
+    <net code="69" name="unconnected-(U2-P1.15-Pad5)" class="Default">
+      <node ref="U2" pin="5" pinfunction="P1.15_5" pintype="bidirectional"/>
+    </net>
+    <net code="70" name="unconnected-(U3-NC-Pad4)" class="Default">
+      <node ref="U3" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

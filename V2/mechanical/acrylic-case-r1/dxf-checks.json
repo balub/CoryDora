@@ -1,0 +1,47 @@
+[
+  {
+    "file": "L01_Base.dxf",
+    "closed_polylines": 1,
+    "holes": 8,
+    "bounds_mm": [
+      88.2,
+      93.2
+    ]
+  },
+  {
+    "file": "L02_Lower_spacer.dxf",
+    "closed_polylines": 2,
+    "holes": 4,
+    "bounds_mm": [
+      88.2,
+      93.2
+    ]
+  },
+  {
+    "file": "L03_USB_spacer.dxf",
+    "closed_polylines": 1,
+    "holes": 4,
+    "bounds_mm": [
+      88.2,
+      93.2
+    ]
+  },
+  {
+    "file": "L04_USB_spacer.dxf",
+    "closed_polylines": 1,
+    "holes": 4,
+    "bounds_mm": [
+      88.2,
+      93.2
+    ]
+  },
+  {
+    "file": "L05_Open_face_rim.dxf",
+    "closed_polylines": 1,
+    "holes": 4,
+    "bounds_mm": [
+      88.2,
+      93.2
+    ]
+  }
+]

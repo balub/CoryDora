@@ -1,0 +1,20 @@
+{
+  "upstream": "https://github.com/adafruit/Adafruit_nRF52_Bootloader",
+  "tag": "0.9.2",
+  "commit": "eefbe6bda98b80cb296e2f1bb1c982d58fe4c12d",
+  "version": "0.9.2-corydora-v2.1",
+  "softdevice": "S140 6.1.1",
+  "compiler": "Homebrew ARM GCC 8.5.0_2",
+  "intelhex": "2.3.0",
+  "sha256": "2b06bb46e15dfa55888a90e86791894ce1090d1042536944d11cf4197e193c4c",
+  "validation": [
+    "Build and link successful; bootloader fits 38 KiB region",
+    "Intel HEX checksums parsed successfully",
+    "Merged SoftDevice identical to pinned upstream image",
+    "Bootloader and MBR parameter UICR pointers correct",
+    "Bootloader stack and reset vectors in expected address ranges",
+    "CoryDora USB/UF2 strings present"
+  ],
+  "hardware_status": "Not connected, not flashed, not hardware-tested. User will connect and flash manually.",
+  "usb_identity": "Prototype uses inherited upstream nice!nano VID 0x239A and PID 0x00B3; strings customized. Not a separately allocated CoryDora VID/PID."
+}
