@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 9,
+  "result": {
+    "content": [
+      {
+        "text": "{\"short_count\":2,\"shorts\":[{\"shorted_nets\":[\"DD-\",\"USB_D+\"]},{\"shorted_nets\":[\"DD+\",\"USB_D-\"]}]}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+}

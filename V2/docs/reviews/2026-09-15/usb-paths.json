@@ -1,0 +1,690 @@
+{
+  "/USB_D+": {
+    "connector_pad": "A6",
+    "module_pad": "24",
+    "pcb_trace_length_mm": 43.38122824721834,
+    "via_count": 4,
+    "path": [
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          135.85,
+          56.85
+        ],
+        "end": [
+          135.85,
+          57.5311
+        ],
+        "width": 0.2,
+        "net": "/USB_D+",
+        "layer": "B.Cu",
+        "length": 0.6811,
+        "uuid": "babe1880-b5b7-476b-bfcd-b50e1d7b4db9"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          135.85,
+          57.5311
+        ],
+        "end": [
+          136.0705,
+          57.7516
+        ],
+        "width": 0.2,
+        "net": "/USB_D+",
+        "layer": "B.Cu",
+        "length": 0.3118340905032675,
+        "uuid": "35d9977c-a79e-4886-8934-fa3530bf8e31"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          136.0705,
+          57.7516
+        ],
+        "end": [
+          136.5633,
+          57.7516
+        ],
+        "width": 0.2,
+        "net": "/USB_D+",
+        "layer": "B.Cu",
+        "length": 0.4928,
+        "uuid": "a939d341-0310-4b0d-abb9-db86909dfcf4"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          136.5633,
+          57.7516
+        ],
+        "end": [
+          136.5633,
+          58.3582
+        ],
+        "width": 0.2,
+        "net": "/USB_D+",
+        "layer": "B.Cu",
+        "length": 0.6066,
+        "uuid": "338518c5-bebd-4c88-b086-6be1cefcee7a"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          136.5633,
+          58.3582
+        ],
+        "end": [
+          138.8166,
+          60.6115
+        ],
+        "width": 0.2,
+        "net": "/USB_D+",
+        "layer": "B.Cu",
+        "length": 3.1866474200952952,
+        "uuid": "b6ea6712-d316-4124-a88c-184937777de5"
+      },
+      {
+        "type": "PCB_VIA",
+        "start": [
+          138.8166,
+          60.6115
+        ],
+        "end": [
+          138.8166,
+          60.6115
+        ],
+        "width": 0.6,
+        "net": "/USB_D+",
+        "layer": "F.Cu",
+        "length": 0.0,
+        "uuid": "050e1d42-beca-467a-b987-492ded1ea733"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          138.8166,
+          60.6115
+        ],
+        "end": [
+          138.8602,
+          60.6551
+        ],
+        "width": 0.2,
+        "net": "/USB_D+",
+        "layer": "F.Cu",
+        "length": 0.06165971131946695,
+        "uuid": "c1560409-a3d2-444b-bd00-f9be065b669d"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          138.8602,
+          60.6551
+        ],
+        "end": [
+          138.8602,
+          63.2203
+        ],
+        "width": 0.2,
+        "net": "/USB_D+",
+        "layer": "F.Cu",
+        "length": 2.5652,
+        "uuid": "c4795a60-1fb9-474e-b929-8c14efbbcedf"
+      },
+      {
+        "type": "PCB_VIA",
+        "start": [
+          138.8602,
+          63.2203
+        ],
+        "end": [
+          138.8602,
+          63.2203
+        ],
+        "width": 0.6,
+        "net": "/USB_D+",
+        "layer": "F.Cu",
+        "length": 0.0,
+        "uuid": "5c2b7123-a41b-4223-b5c1-25c4163ce54f"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          138.1078,
+          63.2203
+        ],
+        "end": [
+          138.8602,
+          63.2203
+        ],
+        "width": 0.2,
+        "net": "/USB_D+",
+        "layer": "B.Cu",
+        "length": 0.7524,
+        "uuid": "56f473b4-2ab0-4434-986b-33e8e987d857"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          136.6375,
+          61.75
+        ],
+        "end": [
+          138.1078,
+          63.2203
+        ],
+        "width": 0.2,
+        "net": "/USB_D+",
+        "layer": "B.Cu",
+        "length": 2.079318200757162,
+        "uuid": "db244170-8904-4bba-8411-a43b8c5a32c3"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          134.3625,
+          61.75
+        ],
+        "end": [
+          136.6375,
+          61.75
+        ],
+        "width": 0.2,
+        "net": "/USB_D+",
+        "layer": "B.Cu",
+        "length": 2.275,
+        "uuid": "e36d71a6-7c09-450d-bb21-b7451b4b1c39"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          134.362,
+          61.75
+        ],
+        "end": [
+          134.3625,
+          61.75
+        ],
+        "width": 0.2,
+        "net": "/USB_D+",
+        "layer": "B.Cu",
+        "length": 0.0005,
+        "uuid": "f71bba43-e5af-4a30-a788-ed40254c97a0"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          134.362,
+          61.75
+        ],
+        "end": [
+          133.0,
+          61.75
+        ],
+        "width": 0.25,
+        "net": "/USB_D+",
+        "layer": "B.Cu",
+        "length": 1.362,
+        "uuid": "6460116d-da41-4227-9cf7-67a1fb495d9b"
+      },
+      {
+        "type": "PCB_VIA",
+        "start": [
+          133.0,
+          61.75
+        ],
+        "end": [
+          133.0,
+          61.75
+        ],
+        "width": 0.6,
+        "net": "/USB_D+",
+        "layer": "F.Cu",
+        "length": 0.0,
+        "uuid": "5aad8b49-42c8-427b-a130-e6703484f066"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          133.0,
+          61.75
+        ],
+        "end": [
+          133.0,
+          67.0
+        ],
+        "width": 0.25,
+        "net": "/USB_D+",
+        "layer": "F.Cu",
+        "length": 5.25,
+        "uuid": "7d560d95-1e13-4a0e-bde1-fb42be960efe"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          133.0,
+          67.0
+        ],
+        "end": [
+          130.45,
+          69.55
+        ],
+        "width": 0.25,
+        "net": "/USB_D+",
+        "layer": "F.Cu",
+        "length": 3.6062445840513924,
+        "uuid": "0126470a-8fdc-40e3-9c63-e34d8cdb07dd"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          130.45,
+          69.55
+        ],
+        "end": [
+          112.295,
+          69.55
+        ],
+        "width": 0.25,
+        "net": "/USB_D+",
+        "layer": "F.Cu",
+        "length": 18.155,
+        "uuid": "23a608e0-4802-45bd-88f7-1d71d8bb8074"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          112.295,
+          69.55
+        ],
+        "end": [
+          111.245,
+          68.5
+        ],
+        "width": 0.25,
+        "net": "/USB_D+",
+        "layer": "F.Cu",
+        "length": 1.48492424049175,
+        "uuid": "d3859a54-575e-4ed3-b09e-7c310b13f716"
+      },
+      {
+        "type": "PCB_VIA",
+        "start": [
+          111.245,
+          68.5
+        ],
+        "end": [
+          111.245,
+          68.5
+        ],
+        "width": 0.6,
+        "net": "/USB_D+",
+        "layer": "F.Cu",
+        "length": 0.0,
+        "uuid": "823108af-37fa-434e-b872-ae4ac86eb3f3"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          111.245,
+          68.5
+        ],
+        "end": [
+          111.245,
+          67.99
+        ],
+        "width": 0.25,
+        "net": "/USB_D+",
+        "layer": "B.Cu",
+        "length": 0.51,
+        "uuid": "537835e4-dcfb-4599-95ed-5b33ccd46031"
+      }
+    ]
+  },
+  "/USB_D-": {
+    "connector_pad": "A7",
+    "module_pad": "23",
+    "pcb_trace_length_mm": 37.216572437932754,
+    "via_count": 2,
+    "path": [
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          136.35,
+          56.85
+        ],
+        "end": [
+          136.35,
+          56.1622
+        ],
+        "width": 0.2,
+        "net": "/USB_D-",
+        "layer": "B.Cu",
+        "length": 0.6878,
+        "uuid": "590f1668-e0a9-45d3-9a53-548c9af3b673"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          136.35,
+          56.1622
+        ],
+        "end": [
+          136.1488,
+          55.961
+        ],
+        "width": 0.2,
+        "net": "/USB_D-",
+        "layer": "B.Cu",
+        "length": 0.28453976874946674,
+        "uuid": "c4f80a04-67cd-4a5b-be79-9d2f1354514e"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          136.1488,
+          55.961
+        ],
+        "end": [
+          135.6112,
+          55.961
+        ],
+        "width": 0.2,
+        "net": "/USB_D-",
+        "layer": "B.Cu",
+        "length": 0.5376,
+        "uuid": "2135af8a-c52b-4e4f-8cb3-497bdda2dc67"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          135.6112,
+          55.961
+        ],
+        "end": [
+          135.35,
+          56.2222
+        ],
+        "width": 0.2,
+        "net": "/USB_D-",
+        "layer": "B.Cu",
+        "length": 0.3693925824918525,
+        "uuid": "3ba3dcdc-6d96-42c5-9282-83e252fb3b89"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          135.35,
+          56.2222
+        ],
+        "end": [
+          135.35,
+          56.85
+        ],
+        "width": 0.2,
+        "net": "/USB_D-",
+        "layer": "B.Cu",
+        "length": 0.6278,
+        "uuid": "ca07d224-8e4f-4c1c-bc23-fc9cfb300d19"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          135.35,
+          58.0627
+        ],
+        "end": [
+          135.35,
+          56.85
+        ],
+        "width": 0.2,
+        "net": "/USB_D-",
+        "layer": "B.Cu",
+        "length": 1.2127,
+        "uuid": "d1bc04ef-7113-478f-897f-60a4143db7cf"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          135.5027,
+          58.2154
+        ],
+        "end": [
+          135.35,
+          58.0627
+        ],
+        "width": 0.2,
+        "net": "/USB_D-",
+        "layer": "B.Cu",
+        "length": 0.21595041097437162,
+        "uuid": "db2406ae-a4e7-4dfc-ae55-5b346842aafd"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          135.5027,
+          59.85
+        ],
+        "end": [
+          135.5027,
+          58.2154
+        ],
+        "width": 0.2,
+        "net": "/USB_D-",
+        "layer": "B.Cu",
+        "length": 1.6346,
+        "uuid": "cdad8bf2-1fea-40dc-af85-ab1872a1d971"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          135.5027,
+          59.85
+        ],
+        "end": [
+          134.3625,
+          59.85
+        ],
+        "width": 0.2,
+        "net": "/USB_D-",
+        "layer": "B.Cu",
+        "length": 1.1402,
+        "uuid": "8ee1765c-471e-40c3-83cd-b84d9beb4599"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          134.362,
+          59.85
+        ],
+        "end": [
+          134.3625,
+          59.85
+        ],
+        "width": 0.2,
+        "net": "/USB_D-",
+        "layer": "B.Cu",
+        "length": 0.0005,
+        "uuid": "f0c5d368-1160-4756-bf58-bc7bc46a83f5"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          134.362,
+          59.85
+        ],
+        "end": [
+          133.0,
+          59.85
+        ],
+        "width": 0.25,
+        "net": "/USB_D-",
+        "layer": "B.Cu",
+        "length": 1.362,
+        "uuid": "7f9e56c5-7610-488b-a6b6-b0b5b7bc6195"
+      },
+      {
+        "type": "PCB_VIA",
+        "start": [
+          133.0,
+          59.85
+        ],
+        "end": [
+          133.0,
+          59.85
+        ],
+        "width": 0.6,
+        "net": "/USB_D-",
+        "layer": "F.Cu",
+        "length": 0.0,
+        "uuid": "9aeadcdf-5fd3-44b6-82c1-800fd60b0fd1"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          133.0,
+          59.85
+        ],
+        "end": [
+          132.3,
+          60.55
+        ],
+        "width": 0.25,
+        "net": "/USB_D-",
+        "layer": "F.Cu",
+        "length": 0.9899494936611666,
+        "uuid": "d152f099-ab21-474a-88d8-2a8b8a9b91a0"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          132.3,
+          60.55
+        ],
+        "end": [
+          132.3,
+          62.7
+        ],
+        "width": 0.25,
+        "net": "/USB_D-",
+        "layer": "F.Cu",
+        "length": 2.15,
+        "uuid": "faf04fc7-b9fd-4735-9453-ce118a1bbcb3"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          132.3,
+          62.7
+        ],
+        "end": [
+          132.5,
+          62.9
+        ],
+        "width": 0.25,
+        "net": "/USB_D-",
+        "layer": "F.Cu",
+        "length": 0.28284271247461906,
+        "uuid": "1e501a2a-7d87-4bec-836e-2603247ef12e"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          132.5,
+          62.9
+        ],
+        "end": [
+          132.5,
+          66.793
+        ],
+        "width": 0.25,
+        "net": "/USB_D-",
+        "layer": "F.Cu",
+        "length": 3.893,
+        "uuid": "f59fc294-3b52-4f6e-88fb-857b713458fe"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          132.5,
+          66.793
+        ],
+        "end": [
+          130.243,
+          69.05
+        ],
+        "width": 0.25,
+        "net": "/USB_D-",
+        "layer": "F.Cu",
+        "length": 3.191880010276076,
+        "uuid": "a365a52f-94ff-4f7c-8bf0-5b398ff581ec"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          130.243,
+          69.05
+        ],
+        "end": [
+          112.895,
+          69.05
+        ],
+        "width": 0.25,
+        "net": "/USB_D-",
+        "layer": "F.Cu",
+        "length": 17.348,
+        "uuid": "a074f90e-a9da-4e2f-88c0-62fc481a506f"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          112.895,
+          69.05
+        ],
+        "end": [
+          112.345,
+          68.5
+        ],
+        "width": 0.25,
+        "net": "/USB_D-",
+        "layer": "F.Cu",
+        "length": 0.7778174593052024,
+        "uuid": "22a5aab0-40f1-468b-8893-dd131372259f"
+      },
+      {
+        "type": "PCB_VIA",
+        "start": [
+          112.345,
+          68.5
+        ],
+        "end": [
+          112.345,
+          68.5
+        ],
+        "width": 0.6,
+        "net": "/USB_D-",
+        "layer": "F.Cu",
+        "length": 0.0,
+        "uuid": "e8eb3706-286a-4562-aef5-0b563db99e73"
+      },
+      {
+        "type": "PCB_TRACK",
+        "start": [
+          112.345,
+          68.5
+        ],
+        "end": [
+          112.345,
+          67.99
+        ],
+        "width": 0.25,
+        "net": "/USB_D-",
+        "layer": "B.Cu",
+        "length": 0.51,
+        "uuid": "359f0c52-2ccb-4ae0-8495-c9ed774898c5"
+      }
+    ]
+  }
+}

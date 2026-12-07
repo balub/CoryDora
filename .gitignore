@@ -1,5 +1,84 @@
-/CoryDora-backups  
-~CoryDora.kicad_pcb.lck
-~CoryDora.kicad_sch.lck
+# ---------------------------------------------------------------------------
+# OS / editor junk
+# ---------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+.history/
+*~
+*.swp
+
+# ---------------------------------------------------------------------------
+# KiCad — lock files (per-session, never share)
+# ---------------------------------------------------------------------------
+*.lck
+~*.lck
+
+# ---------------------------------------------------------------------------
+# KiCad — per-machine local state
+# The .kicad_prl holds window/view settings for one user on one machine.
+# ---------------------------------------------------------------------------
+*.kicad_prl
+
+# ---------------------------------------------------------------------------
+# KiCad — autosave and backups
+# ---------------------------------------------------------------------------
+_autosave-*
+*.bak
+*-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+/CoryDora-backups
+
+# ---------------------------------------------------------------------------
+# KiCad — regenerable caches
+# fp-info-cache is a multi-MB cache KiCad rebuilds on demand.
+# fp-lib-table / sym-lib-table are NOT ignored: they are project config.
+# ---------------------------------------------------------------------------
 fp-info-cache
-fp-lin-table
+
+# ---------------------------------------------------------------------------
+# KiCad — simulation and ERC/DRC scratch output
+# ---------------------------------------------------------------------------
+*.net
+*.xml.bak
+spice-model-cache*
+*.dsn
+*.ses
+
+# ---------------------------------------------------------------------------
+# CAD — backups and scratch
+# Fusion 360 and FreeCAD sources are committed; their backups are not.
+# ---------------------------------------------------------------------------
+*.FCStd1
+*.FCBak
+*.f3d.bak
+*.stl.bak
+.fusion360/
+
+# ---------------------------------------------------------------------------
+# Firmware — build output
+# Compiled artifacts (.uf2 / .hex / .bin) are deliberately NOT ignored, so a
+# flashable release binary can be committed alongside the revision it matches.
+# ---------------------------------------------------------------------------
+.build/
+build/
+*.o
+*.elf
+*.map
+*.lst
+
+# ---------------------------------------------------------------------------
+# Python / tooling (BOM scripts, KiBot, kicad-cli wrappers)
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+node_modules/

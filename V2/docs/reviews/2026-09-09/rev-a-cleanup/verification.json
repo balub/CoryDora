@@ -1,0 +1,284 @@
+{
+  "netlist_comparison": "All prior connections preserved except requested EN1/EN2 changes and USB shield S1-to-SH numbering",
+  "pcb_unchanged": true,
+  "schematic_sha256": "63320e174a041515cb21c9232d4b48485b5231177ca919d566374f88765a0035",
+  "erc_errors": 0,
+  "erc_warnings": 7,
+  "footprints": [
+    {
+      "reference": "C1",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "C2",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "C3",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "C4",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "C5",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "C6",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "C7",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "C8",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "C9",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "C10",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "C11",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "D1",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "D2",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "D3",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "D4",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "D5",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "F1",
+      "footprint": "Fuse:Fuse_0805_2012Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "H1",
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "H2",
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "H3",
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "H4",
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "J4",
+      "footprint": "Connector_USB:USB_C_Receptacle_Palconn_UTC16-G",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "J7",
+      "footprint": "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "JP1",
+      "footprint": "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R1",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R2",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R3",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R4",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R5",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R6",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R7",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R8",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R9",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R10",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R11",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R12",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R16",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "R17",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "SW1",
+      "footprint": "Gateron_KS33_Solderable:Gateron-KS33-Solderable-1U",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "SW2",
+      "footprint": "Gateron_KS33_Solderable:Gateron-KS33-Solderable-1U",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "SW3",
+      "footprint": "Gateron_KS33_Solderable:Gateron-KS33-Solderable-1U",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "SW4",
+      "footprint": "Gateron_KS33_Solderable:Gateron-KS33-Solderable-1U",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "SW5",
+      "footprint": "Gateron_KS33_Solderable:Gateron-KS33-Solderable-1U",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "SW6",
+      "footprint": "Gateron_KS33_Solderable:Gateron-KS33-Solderable-1U",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "SW7",
+      "footprint": "Gateron_KS33_Solderable:Gateron-KS33-Solderable-1U",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "SW8",
+      "footprint": "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "TP1",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "TP2",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "TP3",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "TP4",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "TP5",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "U1",
+      "footprint": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "U2",
+      "footprint": "ISC-nRF52840-A-S&F:ISC-nRF52840-MODULE-F",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "U3",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    },
+    {
+      "reference": "U4",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "status": "resolved; all schematic pin numbers have matching pads"
+    }
+  ]
+}

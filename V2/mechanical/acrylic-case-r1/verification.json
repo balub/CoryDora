@@ -1,0 +1,55 @@
+{
+  "revision": "R1 fit-check prototype",
+  "layers": [
+    {
+      "name": "L01 Base",
+      "z_mm": [
+        -12,
+        -9
+      ],
+      "volume_mm3": 24343.553572714256,
+      "dxf": "L01_Base.dxf"
+    },
+    {
+      "name": "L02 Lower spacer",
+      "z_mm": [
+        -9,
+        -6
+      ],
+      "volume_mm3": 7099.846948614891,
+      "dxf": "L02_Lower_spacer.dxf"
+    },
+    {
+      "name": "L03 USB spacer",
+      "z_mm": [
+        -6,
+        -3
+      ],
+      "volume_mm3": 6793.246948614893,
+      "dxf": "L03_USB_spacer.dxf"
+    },
+    {
+      "name": "L04 USB spacer",
+      "z_mm": [
+        -3,
+        0
+      ],
+      "volume_mm3": 6793.246948614893,
+      "dxf": "L04_USB_spacer.dxf"
+    },
+    {
+      "name": "L05 Open face rim",
+      "z_mm": [
+        0,
+        3
+      ],
+      "volume_mm3": 6793.246948614893,
+      "dxf": "L05_Open_face_rim.dxf"
+    }
+  ],
+  "interferences": [],
+  "source_step": "CoryDora_V2.step",
+  "battery": "Not specified; battery fit unverified",
+  "f3d_export": true,
+  "step_export": true
+}

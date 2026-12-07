@@ -1,0 +1,30 @@
+Drill report for CoryDoraV2.kicad_pcb
+Created on 2026-09-15T23:55:06
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'CoryDoraV2.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (93 holes))
+    T2  0.600mm  0.0236"  (4 holes)  (with 4 slots)
+    T3  0.750mm  0.0295"  (2 holes))
+    T4  1.000mm  0.0394"  (5 holes))
+    T5  1.450mm  0.0571"  (14 holes))
+    T6  1.500mm  0.0591"  (2 holes)  (with 2 slots)
+
+    Total plated holes count 120
+
+
+Not plated through holes are merged with plated holes
+    unplated through holes:
+    =============================================================
+    T7  0.600mm  0.0236"  (2 holes))
+    T8  2.200mm  0.0866"  (4 holes))
+    T9  5.100mm  0.2008"  (7 holes))
+
+    Total unplated holes count 13

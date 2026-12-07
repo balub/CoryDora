@@ -1,0 +1,3415 @@
+1FEATURES
+DESCRIPTION
+APPLICATIONS
+IN
+VSS
+BAT
+bq24075
+OUT
+EN2
+TS
+TEMP
+PACK+
+PACK-
+SYSTEM
+SYSOFF
+System
+ON/OFF
+Control
+IN
+13
+8
+15
+4
+14
+6
+12
+16
+1
+2
+3
+5
+10
+11
+9
+7
+1 F
+m
+4.7 F
+m
+4.7 F
+m
+1.13kW
+1.18kW
+1kW
+1kW
+PGOOD
+CHG
+EN1
+ILM
+CE
+TMR
+ISET
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+1.5A USB-FRIENDLY Li-Ion BATTERY CHARGER AND POWER-PATH MANAGEMENT IC
+•
+Fully Compliant USB Charger
+–
+Selectable 100mA and 500mA Maximum
+Input Current
+The bq2407x series of devices are integrated Li-ion
+linear chargers and system power path management
+–
+100mA Maximum Current Limit Ensures
+devices
+targeted
+at
+space-limited
+portable
+Compliance to USB-IF Standard
+applications. The devices operate from either a USB
+–
+Input based Dynamic Power Management
+port or AC adapter and support charge currents up to
+(VIN-DPM) for Protection Against Poor USB
+1.5A. The input voltage range with input overvoltage
+Sources
+protection supports unregulated adapters. The USB
+•
+28V Input Rating with Overvoltage Protection
+input current limit accuracy and start up sequence
+allow the bq2407x to meet USB-IF inrush current
+•
+Integrated Dynamic Power Path Management
+specification. Additionally, the input dynamic power
+(DPPM) Function Simultaneously and
+management (VIN-DPM) prevents the charger from
+Independently Powers the System and
+crashing incorrectly configured USB sources.
+Charges the Battery
+The
+bq2407x
+features
+dynamic
+power
+path
+•
+Supports up to 1.5A Charge Current with
+management (DPPM) that powers the system while
+Current Monitoring Output (ISET)
+simultaneously
+and
+independently
+charging
+the
+•
+Programmable Input Current Limit up to 1.5A
+battery. The DPPM circuit reduces the charge current
+for Wall Adapters
+when the input current limit causes the system output
+to fall to the DPPM threshold; thus, supplying the
+•
+System Output Tracks Battery Voltage
+system load at all times while monitoring the charge
+(bq24072)
+current separately. This feature reduces the number
+•
+Programmable Termination Current (bq24074)
+of charge and discharge cycles on the battery, allows
+•
+Battery Disconnect Function with SYSOFF
+for proper charge termination and enables the system
+Input (bq24075)
+to run with a defective or absent battery pack.
+•
+Programmable Pre-Charge and Fast-Charge
+Typical Application Circuit
+Safety Timers
+•
+Reverse Current, Short-Circuit and Thermal
+Protection
+•
+NTC Thermistor Input
+•
+Proprietary Start Up Sequence Limits Inrush
+Current
+•
+Status Indication – Charging/Done, Power
+Good
+•
+Small 3 mm × 3 mm 16 Lead QFN Package
+•
+Smart Phones
+•
+Portable Media Players
+•
+Portable Navigation Devices
+•
+Low-Power Handheld Devices
+1
+Please be aware that an important notice concerning availability, standard warranty, and use in critical applications of Texas
+Instruments semiconductor products and disclaimers thereto appears at the end of this data sheet.
+PRODUCTION DATA information is current as of publication date.
+Copyright © 2008, Texas Instruments Incorporated
+Products conform to specifications per the terms of the Texas
+Instruments standard warranty. Production processing does not
+necessarily include testing of all parameters.
+
+DESCRIPTION (CONTINUED)
+ABSOLUTE MAXIMUM RATINGS(1)
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+These devices have limited built-in ESD protection. The leads should be shorted together or the device placed in conductive foam
+during storage or handling to prevent electrostatic damage to the MOS gates.
+Additionally, the regulated system input enables instant system turn-on when plugged in even with a totally
+discharged battery. The power-path management architecture also permits the battery to supplement the system
+current requirements when the adapter cannot deliver the peak system currents, enabling the use of a smaller
+adapter.
+The battery is charged in three phases: conditioning, constant current, and constant voltage. In all charge
+phases, an internal control loop monitors the IC junction temperature and reduces the charge current if the
+internal temperature threshold is exceeded. The charger power stage and charge current sense functions are
+fully integrated. The charger function has high accuracy current and voltage regulation loops, charge status
+display, and charge termination. The input current limit and charge current are programmable using external
+resistors.
+ORDERING INFORMATION
+PART NUMBER
+OPTIONAL
+VOVP
+VOUT(REG)
+VDPPM
+MARKING
+(1)(2)
+FUNCTION
+bq24072RGTR
+6.6 V
+VBAT + 225 mV
+VO(REG) – 100 mV
+TD
+CKP
+bq24072RGTT
+6.6 V
+VBAT + 225 mV
+VO(REG) – 100 mV
+TD
+CKP
+bq24073RGTR
+6.6 V
+4.4 V
+VO(REG) – 100 mV
+TD
+CKQ
+bq24073RGTT
+6.6 V
+4.4 V
+VO(REG) – 100 mV
+TD
+CKQ
+bq24074RGTR
+10.5 V
+4.4 V
+VO(REG) – 100 mV
+ITERM
+BZF
+bq24074RGTT
+10.5 V
+4.4 V
+VO(REG) – 100 mV
+ITERM
+BZF
+bq24075RGTR
+6.6 V
+5.5 V
+4.3 V
+SYSOFF
+CDU
+bq24075RGTT
+6.6 V
+5.5 V
+4.3 V
+SYSOFF
+CDU
+(1)
+The RGT package is available in the following options:
+R - taped and reeled in quantities of 3,000 devices per reel.
+T - taped and reeled in quantities of 250 devices per reel.
+(2)
+This product is RoHS compatible, including a lead concentration that does not exceed 0.1% of total product weight, and is suitable for
+use in specified lead-free soldering processes. In addition, this product uses package materials that do not contain halogens, including
+bromine (Br) or antimony (Sb) above 0.1% of total product weight.
+over the 0°C to 125°C operating free-air temperature range (unless otherwise noted)
+VALUE
+UNIT
+IN (with respect to VSS)
+–0.3 to 28
+V
+BAT (with respect to VSS)
+–0.3 to 5
+V
+VI
+Input Voltage
+OUT, EN1, EN2, CE, TS, ISET, PGOOD, CHG, ILIM, TMR,
+–0.3 to 7
+V
+ITERM, SYSOFF, TD (with respect to VSS)
+II
+Input Current
+IN
+1.6
+A
+OUT
+5
+A
+IO
+Output Current (Continuous)
+BAT (Discharge mode)
+5
+A
+BAT (Charging mode)
+1.5(2)
+A
+Output Sink Current
+CHG, PGOOD
+15
+mA
+TJ
+Junction temperature
+–40 to 150
+°C
+Tstg
+Storage temperature
+–65 to 150
+°C
+(1)
+Stresses beyond those listed under absolute maximum ratings may cause permanent damage to the device. These are stress ratings
+only, and functional operation of the device at these or any other conditions beyond those indicated under recommended operating
+conditions is not implied. Exposure to absolute-maximum-rated conditions for extended periods may affect device reliability. All voltage
+values are with respect to the network ground terminal unless otherwise noted.
+(2)
+The IC operational charging life is reduced to 20,000 hours, when charging at 1.5A and 125°C. The thermal regulation feature reduces
+charge current if the IC’s junction temperature reaches 125°C; thus without a good thermal design the maximum programmed charge
+current may not be reached.
+2
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+DISSIPATION RATINGS
+RECOMMENDED OPERATING CONDITIONS
+ELECTRICAL CHARACTERISTICS
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+POWER RATING
+PACKAGE(1)
+RθJA
+RθJC
+TA ≤25°C
+TA = 85°C
+RGT (2)
+39.47 °C/W
+2.4 °C/W
+2.3 W
+225mW
+(1)
+For the most current package and ordering information, see the Package Option Addendum at the end of this document, or see the TI
+website at www.ti.com.
+(2)
+This data is based on using the JEDEC High-K board and the exposed die pad is connected to a Cu pad on the board. The pad is
+connected to the ground plane by a 2x3 via matrix.
+MIN
+MAX
+UNIT
+IN voltage range
+4.35
+26
+V
+VI
+’72, ’73, ‘75
+4.35
+6.4
+IN operating voltage range
+V
+‘74
+4.35
+10.2
+IIN
+Input current, IN pin
+1.5
+A
+IOUT
+Current, OUT pin
+4.5
+A
+IBAT
+Current, BAT pin (Discharging)
+4.5
+A
+ICHG
+Current, BAT pin (Charging)
+1.5(1)
+A
+TJ
+Junction Temperature
+–40
+125
+°C
+RILIM
+Maximum input current programming resistor
+1100
+8000
+Ω
+RISET
+Fast-charge current programming resistor (2)
+590
+3000
+Ω
+RITERM
+Termination current programming resistor
+0
+15
+kΩ
+RTMR
+Timer programming resistor
+18
+72
+kΩ
+(1)
+The IC operational charging life is reduced to 20,000 hours, when charging at 1.5A and 125°C. The thermal regulation feature reduces
+charge current if the IC’s junction temperature reaches 125°C; thus without a good thermal design the maximum programmed charge
+current may not be reached.
+(2)
+Use a 1% tolerance resistor for RISET to avoid issues with the RISET short test when using the maximum charge current setting.
+Over junction temperature range (0° ≤TJ ≤125°C) and the recommended supply voltage range (unless otherwise noted)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+INPUT
+UVLO
+Undervoltage lock-out
+VIN: 0 V →4 V
+3.2
+3.3
+3.4
+V
+Vhys
+Hysteresis on UVLO
+VIN: 4 V →0 V
+200
+300
+mV
+Input power detected when VIN > VBAT + VIN(DT)
+VIN(DT)
+Input power detection threshold
+55
+80
+130
+mV
+VBAT = 3.6 V, VIN: 3.5 V →4 V
+Vhys
+Hysteresis on VIN(DT)
+VBAT = 3.6 V, VIN: 4 V →3.5 V
+20
+mV
+Time measured from VIN: 0 V →5 V 1 µs
+Deglitch time, input power detected
+tDGL(PGOOD)
+4
+ms
+status
+rise-time to PGOOD = LO
+(’72, ’73, ’75) VIN: 5 V →7 V
+6.4
+6.6
+6.8
+VOVP
+Input overvoltage protection threshold
+V
+(’74) VIN: 5 V →11 V
+10.2
+10.5
+10.8
+Vhys
+Hysteresis on OVP
+(’72, ’73, ’75) VIN: 7 V →5V
+110
+mV
+(’74) VIN: 11 V →5 V
+175
+tDGL(OVP)
+Input overvoltage blanking time (OVP
+50
+µs
+fault deglitch)
+Time measured from VIN: 11 V →5 V with 1 µs
+tREC
+Input overvoltage recovery time
+2
+ms
+fall-time to PGOOD = LO
+ILIM, ISET SHORT CIRCUIT DETECTION (CHECKED DURING STARTUP)
+ISC
+Current source
+VIN > UVLO and VIN > VBAT + VIN(DT)
+1.3
+mA
+VSC
+VIN > UVLO and VIN > VBAT + VIN(DT)
+520
+mV
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+3
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+ELECTRICAL CHARACTERISTICS (continued)
+Over junction temperature range (0° ≤TJ ≤125°C) and the recommended supply voltage range (unless otherwise noted)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+QUIESCENT CURRENT
+CE = LO or HI, input power not detected, No
+IBAT(PDWN)
+Sleep current into BAT pin
+load on OUT pin,
+6.5
+µA
+TJ = 85°C
+EN1= HI, EN2=HI, VIN = 6 V, TJ= 85°C
+50
+µA
+IIN
+Standby current into IN pin
+EN1= HI, EN2=HI, VIN = 10 V, TJ= 85°C
+200
+CE = LO, VIN = 6 V, no load on OUT pin,
+ICC
+Active supply current, IN pin
+1.5
+mA
+VBAT > VBAT(REG), (EN1, EN2) ≠(HI, HI)
+POWER PATH
+VDO(IN-OUT)
+VIN – VOUT
+VIN = 4.3 V, IIN = 1A, VBAT = 4.2V
+300
+475
+mV
+VDO(BAT-OUT)
+VBAT – VOUT
+IOUT = 1 A, VIN = 0 V, VBAT > 3 V
+50
+100
+mV
+VIN > VOUT + VDO(IN-OUT), VBAT < 3.2 V
+3.3
+3.4
+3.5
+OUT pin voltage regulation (bq24072)
+VBAT +
+VBAT +
+VBAT +
+VIN > VOUT + VDO(IN-OUT), VBAT ≥3.2 V
+150mV
+225mV
+275mV
+VO(REG)
+V
+OUT pin voltage regulation (bq24073,
+VIN > VOUT + VDO(IN-OUT)
+4.3
+4.4
+4.5
+bq24074)
+OUT pin voltage regulation (bq24075)
+VIN > VOUT + VDO(IN-OUT)
+5.4
+5.5
+5.6
+EN1 = LO, EN2 = LO
+90
+95
+100
+mA
+IINmax
+Maximum input current
+EN1 = HI, EN2 = LO
+450
+475
+500
+EN2 = HI, EN1 = LO
+KILIM/RILIM
+A
+KILIM
+Maximum input current factor
+ILIM ≥500mA
+1480
+1550
+1620
+AΩ
+200mA < ILIM < 500mA
+1320
+1470
+1620
+Programmable input current limit
+IINmax
+EN2 = HI, EN1 = LO, RILIM = 8 kΩto 1.1 kΩ
+200
+1500
+mA
+range
+Input voltage threshold when input
+VIN-DPM
+EN2 = LO, EN1 = X
+4.35
+4.5
+4.63
+V
+current is reduced
+VO(REG) –
+VO(REG) –
+VO(REG) –
+(’72, ’73, ’74)
+V
+Output voltage threshold when
+180mV
+100mV
+30mV
+VDPPM
+charging current is reduced
+(’75)
+4.2
+4.3
+4.4
+V
+VBAT = 3.6V, RILIM = 1.5kΩ, RLOAD = 10Ω→2Ω
+VOUT ≤VBAT
+VBSUP1
+Enter battery supplement mode
+V
+–40mV
+VBAT = 3.6V, RILIM = 1.5kΩ, RLOAD = 2Ω→10Ω
+VOUT ≥
+VBSUP2
+Exit battery supplement mode
+V
+VBAT–20mV
+Output short-circuit detection
+VO(SC1)
+VIN > VUVLO and VIN > VBAT + VIN(DT)
+0.8
+0.9
+1
+V
+threshold, power-on
+Output short-circuit detection
+VO(SC2)
+threshold, supplement mode VBAT –
+VIN > VUVLO and VIN > VBAT + VIN(DT)
+200
+250
+300
+mV
+VOUT > VO(SC2) indicates short-circuit
+Deglitch time, supplement mode short
+tDGL(SC2)
+250
+µs
+circuit
+Recovery time, supplement mode
+tREC(SC2)
+60
+ms
+short circuit
+BATTERY CHARGER
+Source current for BAT pin
+VBAT = 1.5V
+IBAT
+4
+7.5
+11
+mA
+short-circuit detection
+BAT pin short-circuit detection
+VBAT rising
+VBAT(SC)
+1.6
+1.8
+2.0
+V
+threshold
+VBAT(REG)
+Battery charge voltage
+4.16
+4.20
+4.24
+V
+Pre-charge to fast-charge transition
+VIN > VUVLO and VIN > VBAT + VIN(DT)
+VLOWV
+2.9
+3
+3.1
+V
+threshold
+Deglitch time on pre-charge to
+tDGL1(LOWV)
+25
+ms
+fast-charge transition
+Deglitch time on fast-charge to
+tDGL2(LOWV)
+25
+ms
+pre-charge transition
+4
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+ELECTRICAL CHARACTERISTICS (continued)
+Over junction temperature range (0° ≤TJ ≤125°C) and the recommended supply voltage range (unless otherwise noted)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+VBAT(REG) > VBAT > VLOWV, VIN = 5 V CE = LO,
+Battery fast charge current range
+300
+1500
+mA
+EN1 = LO, EN2 = HI
+CE = LO, EN1= LO, EN2 = HI,
+ICHG
+VBAT > VLOWV, VIN = 5 V, IINmax > ICHG, no load
+Battery fast charge current
+KISET/RISET
+A
+on OUT pin, thermal loop and DPPM loop not
+active
+KISET
+Fast charge current factor
+797
+890
+975
+AΩ
+IPRECHG
+Pre-charge current
+KPRECHG/RISET
+A
+KPRECHG
+Pre-charge current factor
+70
+88
+106
+AΩ
+CE = LO, (EN1, EN2) ≠(LO, LO),
+A
+0.09×ICHG
+0.1×ICHG
+0.11×ICHG
+VBAT > VRCH, t < tMAXCH, VIN = 5 V, DPPM loop
+and thermal loop not active
+Termination comparator detection
+ITERM
+threshold (internally set)
+CE = LO, (EN1, EN2) = (LO, LO),
+0.027×ICHG
+0.033×ICHG
+0.040×ICHG
+VBAT > VRCH, t < tMAXCH, VIN = 5 V, DPPM loop
+and thermal loop not active
+Current for external
+IBIAS(ITERM)
+VIN > VUVLO and VIN > VBAT + VIN(DT)
+72
+75
+78
+µA
+termination-setting resistor
+Termination current threshold
+A
+ITERM
+KITERM × RITERM / RISET
+(externally set) (bq24074)
+USB500 or ISET mode(EN1, EN2) ≠(LO, LO)
+A
+0.0225
+0.0300
+0.0375
+CE = LO, VBAT > VRCH, t < tMAXCH, VIN = 5 V,
+DPPM loop and thermal loop not active
+K Factor for termination detection
+KITERM
+threshold (externally set) (bq24074)
+USB100 mode (EN1, EN2) = (LO, LO),
+0.008
+0.0100
+0.012
+CE = LO, VBAT > VRCH, t < tMAXCH, VIN = 5 V,
+DPPM loop and thermal loop not active
+tDGL(TERM)
+Deglitch time, termination detected
+25
+ms
+VBAT(REG)
+VBAT(REG)
+VBAT(REG)
+VRCH
+Recharge detection threshold
+VIN > VUVLO and VIN > VBAT + VIN(DT)
+V
+–140mV
+–100mV
+–60mV
+Deglitch time, recharge threshold
+tDGL(RCH)
+62.5
+ms
+detected
+VBAT = 3.6 V. Time measured from
+Delay time, input power loss to OUT
+tDGL(NO-IN)
+20
+ms
+LDO turn-off
+VIN: 5 V →3 V 1 µs fall-time
+IBAT(DET)
+Sink current for battery detection
+VBAT = 2.5V
+5
+7.5
+10
+mA
+tDET
+Battery detection timer
+BAT high or low
+250
+ms
+BATTERY CHARGING TIMERS
+tPRECHG
+Pre-charge safety timer value
+TMR = floating
+1440
+1800
+2160
+s
+tMAXCHG
+Charge safety timer value
+TMR = floating
+14400
+18000
+21600
+s
+tPRECHG
+Pre-charge safety timer value
+18 kΩ< RTMR < 72 kΩ
+RTMR × KTMR
+s
+tMAXCHG
+Charge safety timer value
+18 kΩ< RTMR < 72 kΩ
+10×RTMR ×KTMR
+s
+KTMR
+Timer factor
+36
+48
+60
+s/kΩ
+BATTERY-PACK NTC MONITOR(1)
+INTC
+NTC bias current
+VIN > VUVLO and VIN > VBAT + VIN(DT)
+72
+75
+78
+µA
+VHOT
+High temperature trip point
+Battery charging, VTS Falling
+270
+300
+330
+mV
+VHYS(HOT)
+Hysteresis on high trip point
+Battery charging, VTS Rising from VHOT
+30
+mV
+VCOLD
+Low temperature trip point
+Battery charging, VTS Rising
+2000
+2100
+2200
+mV
+VHYS(COLD)
+Hysteresis on low trip point
+Battery charging, VTS Falling from VCOLD
+300
+mV
+Deglitch time, pack temperature fault
+tDGL(TS)
+TS fault detected to charger disable
+50
+ms
+detection
+TS function disable threshold
+VDIS(TS)
+TS unconnected
+VIN - 200mV
+V
+(bq24072, bq24073)
+THERMAL REGULATION
+TJ(REG)
+Temperature regulation limit
+125
+°C
+TJ(OFF)
+Thermal shutdown temperature
+TJ Rising
+155
+°C
+TJ(OFF-HYS)
+Thermal shutdown hysteresis
+20
+°C
+(1)
+These numbers set trip points of 0°C and 50°C while charging, with 3°C hysteresis on the trip points, with a Vishay Type 2 curve NTC
+with an R25 of 10 kΩ.
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+5
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+1
+2
+3
+4
+12
+11
+10
+9
+ILIM
+OUT
+OUT
+CHG
+TS
+BAT
+BAT
+CE
+ISET
+TD
+PGOOD
+VSS
+TMR
+IN
+EN2
+EN1
+16 15 14 13
+5
+6
+7
+8
+bq24075
+1
+2
+3
+4
+12
+11
+10
+9
+ILIM
+OUT
+OUT
+CHG
+TS
+BAT
+BAT
+CE
+ISET
+ITERM
+PGOOD
+VSS
+TMR
+IN
+EN2
+EN1
+16 15 14 13
+5
+6
+7
+8
+bq24074
+SYSOFF
+1
+2
+3
+4
+12
+11
+10
+9
+ILIM
+OUT
+OUT
+CHG
+TS
+BAT
+BAT
+CE
+ISET
+PGOOD
+VSS
+TMR
+IN
+EN2
+EN1
+16 15 14 13
+5
+6
+7
+8
+bq24072
+bq24073
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+ELECTRICAL CHARACTERISTICS (continued)
+Over junction temperature range (0° ≤TJ ≤125°C) and the recommended supply voltage range (unless otherwise noted)
+PARAMETER
+TEST CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+LOGIC LEVELS ON EN1, EN2, CE, SYSOFF, TD
+VIL
+Logic LOW input voltage
+0
+0.4
+V
+VIH
+Logic HIGH input voltage
+1.4
+6
+V
+IIL
+Input sink current
+VIL= 0V
+1
+µA
+IIH
+Input source current
+VIH= 1.4V
+10
+µA
+LOGIC LEVELS ON PGOOD, CHG
+VOL
+Output LOW voltage
+ISINK = 5 mA
+0.4
+V
+RGT PACKAGE
+(Top View)
+TERMINAL FUNCTIONS
+TERMINAL
+NO.
+I/O
+DESCRIPTION
+NAME
+'72, '73
+'74
+'75
+External NTC Thermistor Input. Connect the TS input to the NTC thermistor in the battery pack. TS monitors
+TS
+1
+1
+1
+I
+a 10kΩNTC thermistor. For applications that do not utilize the TS function, connect a 10kΩfixed resistor
+from TS to VSS to maintain a valid voltage level on TS.
+Charger Power Stage Output and Battery Voltage Sense Input. Connect BAT to the positive terminal of the
+BAT
+2, 3
+2, 3
+2, 3
+I/O
+battery. Bypass BAT to VSS with a 4.7 µF to 47 µF ceramic capacitor.
+Charge Enable Active-Low Input. Connect CE to a high logic level to place the battery charger in standby
+mode. In standby mode, OUT is active and battery supplement mode is still available. Connect CE to a low
+CE
+4
+4
+4
+I
+logic level to enable the battery charger. CE is internally pulled down with ~285 kΩ. Do not leave CE
+unconnected to ensure proper operation.
+EN2
+5
+5
+5
+I
+Input Current Limit Configuration Inputs. Use EN1 and EN2 control the maximum input current and enable
+USB compliance. See Table 2 for the description of the operation states. EN1 and EN2 are internally pulled
+EN1
+6
+6
+6
+I
+down with ≈285 kΩ. Do not leave EN1 or EN2 unconnected to ensure proper operation.
+Open-drain Power Good Status Indication Output. PGOOD pulls to VSS when a valid input source is
+PGOOD
+7
+7
+7
+O
+detected. PGOOD is high-impedance when the input power is not within specified limits. Connect PGOOD to
+the desired logic voltage rail using a 1kΩ-100kΩresistor, or use with an LED for visual indication.
+VSS
+8
+8
+8
+–
+Ground. Connect to the thermal pad and to the ground rail of the circuit.
+Open-Drain Charging Status Indication Output. CHG pulls to VSS when the battery is charging. CHG is high
+CHG
+9
+9
+9
+O
+impedance when charging is complete and when charger is disabled. Connect CHG to the desired logic
+voltage rail using a 1kΩ-100kΩresistor, or use with an LED for visual indication.
+System Supply Output. OUT provides a regulated output when the input is below the OVP threshold and
+above the regulation voltage. When the input is out of the operation range, OUT is connected to VBAT except
+OUT
+10, 11
+10, 11
+10, 11
+O
+when SYSOFF is high (bq24075 only). Connect OUT to the system load. Bypass OUT to VSS with a 4.7 µF
+to 47 µF ceramic capacitor.
+Adjustable Current Limit Programming Input. Connect a 1100 Ωto 8 kΩresistor from ILIM to VSS to program
+ILIM
+12
+12
+12
+I
+the maximum input current (EN2=1, EN1=0). The input current includes the system load and the battery
+charge current. Leaving ILIM unconnected disables all charging.
+Input Power Connection. Connect IN to the external DC supply (AC adapter or USB port). The input operating
+range is 4.35V to 6.6V (bq24072, bq24073, and bq24075) or 4.35V to 10.5V (bq23074). The input can accept
+IN
+13
+13
+13
+I
+voltages up to 26V without damage but operation is suspended. Connect bypass capacitor 1 µF to 10 µF to
+VSS.
+6
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+TERMINAL FUNCTIONS (continued)
+TERMINAL
+NO.
+I/O
+DESCRIPTION
+NAME
+'72, '73
+'74
+'75
+Timer Programming Input. TMR controls the pre-charge and fast-charge safety timers. Connect TMR to VSS
+TMR
+14
+14
+14
+I
+to disable all safety timers. Connect a 18 kΩto 72 kΩresistor between TMR and VSS to program the timers
+a desired length. Leave TMR unconnected to set the timers to the default values.
+Termination Disable Input. Connect TD high to disable charger termination. Connect TD to VSS to enable
+charger termination. TD is checked during startup only and cannot be changed during operation. See the TD
+TD
+15
+–
+–
+I
+section in this datasheet for a description of the behavior when termination is disabled. TD is internally pulled
+down to VSS with ~285 kΩ. Do not leave TD unconnected to ensure proper operation.
+Termination Current Programming Input. Connect a 0 Ωto 15 kΩresistor from ITERM to VSS to program the
+ITERM
+–
+15
+–
+I
+termination current. Leave ITERM unconnected to set the termination current to the default 10% termination
+threshold.
+System Enable Input. Connect SYSOFF high to turn off the FET connecting the battery to the system output.
+When an adapter is connected, charging is also disabled. Connect SYSOFF low for normal operation.
+SYSOFF
+–
+–
+15
+I
+SYSOFF is internally pulled up to VBAT through a large resistor (~5 MΩ). Do not leave SYSOFF unconnected
+to ensure proper operation.
+Fast Charge Current Programming Input. Connect a 590 Ωto 3 kΩresistor from ISET to VSS to program the
+fast charge current level. Charging is disabled if ISET is left unconnected. While charging, the voltage at ISET
+ISET
+16
+16
+16
+I/O
+reflects the actual charging current and can be used to monitor charge current. See the SubSec2 1.1 section
+for more details.
+There is an internal electrical connection between the exposed thermal pad and the VSS pin of the device.
+Thermal
+The thermal pad must be connected to the same potential as the VSS pin on the printed circuit board. Do not
+–
+Pad
+use the thermal pad as the primary ground input for the device. VSS pin must be connected to ground at all
+times.
+Table 1. EN1/EN2 Settings
+EN2
+EN1
+Maximum input current into IN pin
+0
+0
+100 mA. USB100 mode
+0
+1
+500 mA. USB500 mode
+1
+0
+Set by an external resistor from ILIM to VSS
+1
+1
+Standby (USB suspend mode)
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+7
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+SIMPLIFIED BLOCK DIAGRAM
+USB100
+USB500
+VREF- ILIM
+USB-susp
+Short Detect
+Short Detect
+TJ(REG)
+TJ
+VDPPM
+VOUT
+VBAT(REG)
+VBAT(SC)
+VO(REG)
+VO(SC1)
+OUT-SC1
+tDGL(TERM)
+BAT-SC
+Q1
+Q2
+tDGL1(LOWV)
+tDGL(RCH)
+VLOWV
+VRCH
+INTC
+VHOT
+VCOLD
+tDGL(NO-IN)
+t DGL(PGOOD)
+tBLK(OVP)
+VBAT + VIN-DT
+VUVLO
+VOVP
+VIN
+Dynamically
+Controlled
+Oscillator
+VIPRECHG
+VICHG
+VISET
+~100mV
+Fast-Charge
+Timer
+Pre-Charge
+Timer
+Halt timers
+Timer fault
+EN1
+EN2
+USB Suspend
+EN2
+CE
+IN
+EN1
+EN2
+CHG
+PGOOD
+TS
+TD
+(bq24072,
+bq24073)
+OUT
+BAT
+ISET
+ILIM
+TMR
+Charge Control
+VIN-LOW
+VBAT
+OUT-SC2
+Reset timers
+t DGL(TS)
+Timers disabled
+IBIAS- ITERM
+ITERM
+bq24074
+VOUT
+Supplement
+I TERM-floating
+t DGL(SC2)
+VBAT
+250mV
+40mV
+VDIS(TS)
+~3V
+tDGL2(LOWV)
+225mV
+(’72, ’73, ’75)
+2.25V
+Fastcharge
+225mV
+Precharge
+SYSOFF
+bq24075
+CHARGEPUMP
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+8
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+TYPICAL CHARACTERISTICS
+VIN
+500 mV/div
+4 ms/div
+5 V/div
+IBAT
+VPGOOD
+5 V/div
+V
+4.4 V
+OUT
+V
+3.6 V
+BAT
+500 mA/div
+VCHG
+IBAT
+2 V/div
+400 ms/div
+VBAT
+1 A/div
+5 V/div
+Battery
+Removed
+Battery Detection Mode
+VCHG
+IBAT
+2 V/div
+400 ms/div
+VBAT
+1 A/div
+5 V/div
+Charging Initiated
+Battery Detection Mode
+Battery Inserted
+IOUT
+IBAT
+V
+3.6 V
+BAT
+500 mA/div
+200 mV/div
+1 ms/div
+V
+3.825 V
+OUT
+1 A/div
+Supplement Mode
+Tracking to V
++225 mV
+BAT
+IOUT
+IBAT
+V
+3.8 V
+BAT
+500 mA/div
+500 mV/div
+1 ms/div
+V
+4.4 V
+OUT
+1 A/div
+Supplement Mode
+IOUT
+IBAT
+200 mV/div
+400
+s/div
+m
+V
+4.4 V
+OUT
+500 mA/div
+500 mA/div
+5 V/div
+2 V/div
+400
+s/div
+m
+500 mA/div
+VSYSOFF
+IBAT
+V
+4 V
+BAT
+V
+5.5 V
+OUT
+VCE
+IBAT
+V
+3.6 V
+BAT
+VCHG
+500 mA/div
+1 V/div
+5 V/div
+5 V/div
+10 ms/div
+Mandatory Precharge
+10 V/div
+500 mV/div
+1 A/div
+40
+s/div
+m
+VIN
+IBAT
+V
+4.2 V
+BAT
+V
+4.4 V
+OUT
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+VIN = 6V, EN1=1, EN2=0, bq24073 application circuit, TA = 25°C, unless otherwise noted.
+ADAPTER PLUG-IN
+BATTERY CONNECTED
+BATTERY DETECTION
+BATTERY DETECTION
+RLOAD = 10Ω
+BATTERY INSERTED
+BATTERY REMOVED
+Figure 1.
+Figure 2.
+Figure 3.
+ENTERING AND EXITING BATTERY
+ENTERING AND EXITING BATTERY
+ENTERING AND EXITING DPPM
+SUPPLEMENT MODE
+SUPPLEMENT MODE
+MODE
+RLOAD = 25ΩTO 4.5Ω
+RLOAD = 20ΩTO 4.5Ω
+RLOAD = 20Ωto 9Ω
+bq24074
+bq24072
+Figure 4.
+Figure 5.
+Figure 6.
+SYSTEM ON/OFF WITH INPUT
+OVP FAULT
+CONNECTED
+VIN = 6V to 15V
+VIN = 6V
+CHARGER ON/OF USING CE
+RLOAD = 10Ω
+bq24075
+Figure 7.
+Figure 8.
+Figure 9.
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+9
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+5 V/div
+500 mA/div
+4 ms/div
+2 V/div
+VSYSOFF
+IBAT
+V
+4 V
+BAT
+VOUT
+Battery Powering
+System
+System Power Off
+600
+400
+100
+Temperature - C
+o
+300
+200
+500
+0120
+125
+130
+135
+140
+145
+I
+- mA
+BAT
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+0.7
+0
+25
+50
+75
+100
+125
+T - Junction Temperature - °C
+J
+Dropout Voltage - V -V
+IN
+OUT
+I = 1 A
+L
+0
+20
+40
+60
+80
+100
+120
+0
+25
+50
+75
+100
+125
+T - Junction Temperature - °C
+J
+Dropout Voltage - V
+-V
+BAT
+OUT
+VBAT = 3 V
+VBAT = 3.9 V
+I = 1 A
+L
+3
+3.2
+3.4
+3.6
+3.8
+4
+4.2
+4.4
+4.6
+2
+2.5
+3
+3.5
+4
+4.5
+V
+- Output Voltage - V
+O
+V
+- Battery Voltage - V
+BAT
+V
+= 5 V
+IN
+3.60
+3.62
+3.64
+3.66
+3.68
+3.70
+3.72
+3.74
+3.76
+3.78
+3.80
+0
+25
+50
+75
+100
+125
+T - Junction Temperature - °C
+J
+V
+- Output Voltage - V
+O
+V
+= 5 V,
+V
+= 3.5 V,
+I = 1 A
+IN
+BAT
+L
+5.25
+5.30
+5.35
+5.40
+5.45
+5.50
+5.55
+5.60
+5.65
+5.70
+5.75
+0
+25
+50
+75
+100
+125
+T - Junction Temperature - °C
+J
+V
+- Output Voltage - V
+O
+V
+= 6 V,
+I = 1 A
+IN
+L
+4.30
+4.33
+4.35
+4.38
+4.40
+4.43
+4.45
+0
+25
+50
+75
+100
+125
+T - Junction Temperature - °C
+J
+V
+- Output Voltage - V
+O
+V
+= 5 V,
+I = 1 A
+IN
+L
+4.180
+4.185
+4.190
+4.195
+4.200
+4.205
+4.210
+0
+5
+10
+15
+20
+25
+30
+T - Junction Temperature - °C
+J
+V
+- Regulation Voltage - V
+BAT
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+TYPICAL CHARACTERISTICS (continued)
+VIN = 6V, EN1=1, EN2=0, bq24073 application circuit, TA = 25°C, unless otherwise noted.
+SYSTEM ON/OFF WITH INPUT NOT
+CONNECTED
+DROPOUT VOLTAGE
+VIN = 0V
+vs
+bq24075
+THERMAL REGULATION
+TEMPERATURE
+Figure 10.
+Figure 11.
+Figure 12.
+DROPOUT VOLTAGE
+bq24072
+bq24072
+vs
+OUTPUT REGULATION VOLTAGE
+OUTPUT REGULATION VOLTAGE
+TEMPERATURE
+vs
+vs
+NO INPUT SUPPLY
+BATTERY VOLTAGE
+TEMPERATURE
+Figure 13.
+Figure 14.
+Figure 15.
+bq24073/ 74
+bq24075
+OUTPUT REGULATION VOLTAGE
+OUTPUT REGULATION VOLTAGE
+BAT REGULATION VOLTAGE
+vs
+vs
+vs
+TEMPERATURE
+TEMPERATURE
+TEMPERATURE
+Figure 16.
+Figure 17.
+Figure 18.
+10
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+0
+100
+200
+300
+400
+500
+600
+700
+800
+5
+6
+7
+8
+9
+10
+V - Input Voltage - V
+I
+I
+- Input Current - mA
+LIM
+RILIM
+USB500
+USB100
+10.20
+10.25
+10.30
+10.35
+10.40
+10.45
+10.50
+10.55
+10.60
+10.65
+10.70
+0
+25
+50
+75
+100
+125
+T - Junction Temperature - °C
+J
+V
+- Output Voltage Threshold - V
+OVP
+V Rising
+I
+V Falling
+I
+10.5 V
+6.45
+6.50
+6.55
+6.60
+6.65
+6.70
+0
+25
+50
+75
+100
+125
+T - Junction Temperature - °C
+J
+V
+- Output Voltage Threshold - V
+OVP
+6.6 V
+V Rising
+I
+V Falling
+I
+R       = 900
+ISET
+W
+0.95
+0.97
+0.99
+1.01
+1.03
+1.05
+3
+3.2
+3.4
+3.6
+3.8
+4
+4.2
+I
+- Fast Charge Current - A
+BAT
+V
+- Battery Voltage - V
+BAT
+R       = 3 k
+ISET
+W
+280
+285
+290
+295
+300
+305
+310
+3
+3.2
+3.4
+3.6
+3.8
+4
+4.2
+I
+- Fast Charge Current - A
+BAT
+V
+- Battery Voltage - V
+BAT
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+2
+2.2
+2.4
+2.6
+2.8
+3
+I
+- Precharge Current - A
+BAT
+V
+- Battery Voltage - V
+BAT
+R       = 900
+ISET
+W
+28.5
+29
+29.5
+30
+30.5
+31
+31.5
+2
+2.2
+2.4
+2.6
+2.8
+3
+I
+- Precharge Current - A
+BAT
+V
+- Battery Voltage - V
+BAT
+R       = 3 k
+ISET
+W
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+TYPICAL CHARACTERISTICS (continued)
+VIN = 6V, EN1=1, EN2=0, bq24073 application circuit, TA = 25°C, unless otherwise noted.
+bq24072/ 73/ 75
+bq24074
+OVERVOLTAGE PROTECTION
+OVERVOLTAGE PROTECTION
+bq24074
+THRESHOLD
+THRESHOLD
+INPUT CURRENT LIMIT
+vs
+vs
+vs
+TEMPERATURE
+TEMPERATURE
+INPUT VOLTAGE
+Figure 19.
+Figure 20.
+Figure 21.
+FASTCHARGE CURRENT
+FASTCHARGE CURRENT
+PRECHARGE CURRENT
+vs
+vs
+vs
+BATTERY VOLTAGE
+BATTERY VOLTAGE
+BATTERY VOLTAGE
+Figure 22.
+Figure 23.
+Figure 24.
+PRECHARGE CURRENT
+vs
+BATTERY VOLTAGE
+Figure 25.
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+11
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+APPLICATION CIRCUITS
+IN
+VSS
+BAT
+DC+
+GND
+Adaptor
+HOST
+bq24072
+bq24073
+CE
+OUT
+TD
+EN1
+EN2
+TS
+TEMP
+PACK+
+PACK-
+SYSTEM
+ISET
+PGOOD
+CHG
+TMR
+ILM
+R3
+1.13 kW
+R4
+1.5 kW
+R1
+46.4 kW
+R2
+1.18 kW
+R5
+1.5 kW
+C2
+4.7
+F
+m
+C1
+1
+F
+m
+C3
+4.7
+F
+m
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+VIN = UVLO to VOVP, IFASTCHG = 800mA, IIN(MAX) = 1.3A, Battery Temperature Charge Range = 0°C to 50°C, 6.25
+hour Fastcharge Safety Timer
+Figure 26. Using bq24072/ bq24073 in a Host Controlled Charger Application
+12
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+IN
+VSS
+BAT
+DC+
+GND
+Adaptor
+bq24074
+CE
+OUT
+TMR
+EN1
+EN2
+TS
+TEMP
+PACK+
+PACK-
+C1
+1
+F
+m
+C3
+4.7 F
+m
+C2
+4.7
+F
+m
+R4
+R5
+1.5 kW
+R3
+1.13 kW
+SYSTEM
+1.5 kW
+IN
+VSS
+BAT
+TS
+ISET
+PGOOD
+CHG
+ITERM
+ILM
+R1
+4.12 kW
+R2
+1.18 kW
+IN
+VSS
+BAT
+ISET
+DC+
+GND
+Adaptor
+HOST
+bq24075
+CE
+PGOOD
+OUT
+SYSOFF
+EN1
+EN2
+TS
+TEMP
+PACK+
+PACK-
+R3
+1.13 kW
+R4
+1.5 kW
+R1
+46.4 kW
+SYSTEM
+CHG
+TMR
+ILM
+R2
+1.18 kW
+R5
+1.5 kW
+C2
+4.7
+F
+m
+C1
+1
+F
+m
+C3
+4.7
+F
+m
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+VIN = UVLO to VOVP, IFASTCHG = 800mA, IIN(MAX) = 1.3A, ITERM = 110mA, Battery Temperature Charge
+Range = 0°C to 50°C, Safety Timers disabled
+Figure 27. Using bq24074 in a Stand Alone Charger Application
+VIN = UVLO to VOVP, IFASTCHG = 800mA, IIN(MAX) = 1.3A, Battery Temperature Charge Range = 0°C to 50°C,
+6.25 hour Fastcharge Safety Timer
+Figure 28. Using bq24075 to Disconnect the Battery from the System
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+13
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+EXPLANATION OF DEGLITCH TIMES AND COMPARATOR HYSTERESIS
+VOVP
+V
+- V
+OVP
+hys(OVP)
+V
++ V
+BAT
+IN(DT)
+V
++ V
+- V
+BAT
+IN(DT)
+hys(INDT)
+UVLO
+UVLO - Vhys(UVLO)
+PGOOD
+tDGL(PGOOD)
+tDGL(OVP)
+tDGL(PGOOD)
+tDGL(NO-IN)
+VIN
+t < tDGL(OVP)
+Typical Input Voltage
+Operating Range
+VBAT
+VLOWV
+ICHG
+IPRE-CHG
+Pre-Charge
+Fast-Charge
+Pre-Charge
+Fast-Charge
+t < tDGL1(LOWV)
+tDGL1(LOWV)
+tDGL2(LOWV)
+t < tDGL2(LOWV)
+tDGL1(LOWV)
+VRCH
+VBAT
+t < tDGL(RCH)
+tDGL(RCH)
+Re-Charge
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+Figures not to scale
+Figure 29. Power-Up, Power-Down, Power Good Indication
+Figure 30. Pre- to Fast-Charge, Fast- to Pre-Charge Transition – tDGL1(LOWV), tDGL2(LOWV)
+Figure 31. Recharge – tDGL(RCH)
+14
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+Turn
+Q2 OFF
+tREC(SC2)
+Force
+Q2 ON
+Turn
+Q2 OFF
+tREC(SC2)
+Force
+Q2 ON
+V
+- V
+BAT
+OUT
+VO(SC2)
+Recover
+t < tDGL(SC2)
+tDGL(SC2)
+tDGL(SC2)
+t < tDGL(SC2)
+VCOLD
+V
+- V
+COLD
+hys(COLD)
+V
+- V
+HOT
+hys(HOT)
+VHOT
+VTS
+t < tDGL(TS)
+tDGL(TS)
+Suspend
+Charging
+Resume
+Charging
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+Figure 32. OUT Short-Circuit – Supplement Mode
+Figure 33. Battery Pack Temperature Sensing – TS Pin. Battery Temperature Increasing
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+15
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+DETAILED FUNCTIONAL DESCRIPTION
+UNDERVOLTAGE LOCKOUT (UVLO)
+POWER ON
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+The bq2407x devices are integrated Li-Ion linear chargers and system power path management devices targeted
+at space-limited portable applications. The device powers the system while simultaneously and independently
+charging the battery. This feature reduces the number of charge and discharge cycles on the battery, allows for
+proper charge termination and enables the system to run with a defective or absent battery pack. It also allows
+instant system turn-on even with a totally discharged battery. The input power source for charging the battery
+and running the system can be an AC adapter or a USB port. The devices feature Dynamic Power Path
+Management (DPPM), which shares the source current between the system and battery charging, and
+automatically reduces the charging current if the system load increases. When charging from a USB port, the
+input dynamic power management (VIN-DPM) circuit reduces the input current if the input voltage falls below a
+threshold, preventing the USB port from crashing. The power-path architecture also permits the battery to
+supplement the system current requirements when the adapter cannot deliver the peak system currents.
+The bq2407X family remains in power down mode when the input voltage at the IN pin is below the undervoltage
+threshold (UVLO).
+During the power down mode the host commands at the control inputs (CE, EN1 and EN2) are ignored. The Q1
+FET connected between IN and OUT pins is off, and the status outputs CHG and PGOOD are high impedance.
+The Q2 FET that connects BAT to OUT is ON. (If SYSOFF is high, Q2 is off). During power down mode, the
+VOUT(SC2) circuitry is active and monitors for overload conditions on OUT.
+When VIN exceeds the UVLO threshold, the bq2407x powers up. While VIN is below VBAT + VIN(DT), the host
+commands at the control inputs (CE, EN1 and EN2) are ignored. The Q1 FET connected between IN and OUT
+pins is off, and the status outputs CHG and PGOOD are high impedance. The Q2 FET that connects BAT to
+OUT is ON. (If SYSOFF is high, Q2 is off). During this mode, the VOUT(SC2) circuitry is active and monitors for
+overload conditions on OUT.
+Once VIN rises above VBAT + VIN(DT), PGOOD is driven low to indicate the valid power status and the CE, EN1,
+and EN2 inputs are read. The device enters standby mode if (EN1 = EN2 = HI) or if an input overvoltage
+condition occurs. In standby mode, Q1 is OFF and Q2 is ON so OUT is connected to the battery input. (If
+SYSOFF is high, FET Q2 is off). During this mode, the VOUT(SC2) circuitry is active and monitors for overload
+conditions on OUT.
+When the input voltage at IN is within the valid range: VIN > UVLO AND VIN > VBAT + VIN(DT) AND VIN < VOVP, and
+the EN1 and EN2 pins indicate that the USB suspend mode is not enabled [(EN1, EN2) ≠(HI, HI)] all internal
+timers and other circuit blocks are activated. The device then checks for short-circuits at the ISET and ILIM pins.
+If no short conditions exists, the device switches on the input FET Q1 with a 100mA current limit to checks for a
+short circuit at OUT. When VOUT is above VSC, the FET Q1 switches to the current limit threshold set by EN1,
+EN2 and RILIM and the device enters into the normal operation. During normal operation, the system is powered
+by the input source (Q1 is regulating), and the device continuously monitors the status of CE, EN1 and EN2 as
+well as the input voltage conditions.
+16
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+PGOOD = Low
+UVLO<VIN<VOVP
+and
+VIN>VBAT+VIN(DT)
+No
+Yes
+EN1=EN2=1
+Yes
+No
+ILIM or ISET short?
+Yes
+PGOOD = Hi-Z
+CHG = Hi-Z
+BATTFET ON
+Begin Startup
+IIN(MAX) 100mA
+VOUT short?
+Yes
+No
+No
+Input Current
+Limit set by EN1
+and EN2
+CE = Low
+No
+Begin Charging
+Yes
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+Figure 34. Startup Flow Diagram
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+17
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+OVERVOLTAGE PROTECTION (OVP)
+DYNAMIC POWER-PATH MANAGEMENT
+INPUT SOURCE CONNECTED (ADAPTER or USB)
+50μC
+10μC
+100 μs/div
+20 mA/div
+USB100 Current Limit
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+The bq2407x accepts inputs up to 28V without damage. Additionally, an overvoltage protection (OVP) circuit is
+implemented that shuts off the internal LDO and discontinues charging when VIN > VOVP for a period long than
+tDGL(OVP). When in OVP, the system output (OUT) is connected to the battery and PGOOD is high impedance.
+Once the OVP condition is removed, a new power on sequence starts (See the SubSec2 0.1 section). The safety
+timers are reset and a new charge cycle will be indicated by the CHG output.
+The bq2407x features an OUT output that powers the external load connected to the battery. This output is
+active whenever a source is connected to IN or BAT. The following sections discuss the behavior of OUT with a
+source connected to IN to charge the battery and a battery source only.
+With a source connected, the dynamic power-path management (DPPM) circuitry of the bq2407x monitors the
+input current continuously. The OUT output for the bq24073/ 74/ 75 is regulated to a fixed voltage (VO(REG)). For
+the bq24072, OUT is regulated to 200mV above the voltage at BAT. When the BAT voltage falls below 3.2V,
+OUT is clamped to 3.4V. This allows for proper startup of the system load even with a discharged battery. The
+current into IN is shared between charging the battery and powering the system load at OUT. The bq2407x has
+internal selectable current limits of 100mA (USB100) and 500mA (USB500) for charging from USB ports, as well
+as a resistor-programmable input current limit.
+The bq2407x is USB IF compliant for the inrush current testing. The USB spec allows up to 10µF to be hard
+started, which establishes 50µC as the maximum inrush charge value when exceeding 100mA. The input current
+limit for the bq2407x prevents the input current from exceeding this limit, even with system capacitances greater
+than 10µF. Note that the input capacitance to the device must be selected small enough to prevent a violation
+(<10µF), as this current is not limited. Figure 35 demonstrates the startup of the bq2407x and compares it to the
+USB-IF specification.
+Figure 35. USB-IF Inrush Current Test
+The input current limit selection is controlled by the state of the EN1 and EN2 pins as shown in Table 1. When
+using the resistor-programmable current limit, the input current limit is set by the value of the resistor connected
+from the ILIM pin to VSS, and is given by the equation:
+IIN-MAX = KILIM/RILIM
+The input current limit is adjustable up to 1.5A. The valid resistor range is 1.1 kΩto 8 kΩ.
+When the IN source is connected, priority is given to the system load. The DPPM and Battery Supplement
+modes are used to maintain the system load. Figure 37 and Figure 38 illustrate examples of the DPPM and
+supplement modes. These modes are explained in detail in the following sections.
+18
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+4 ms/div
+500mV/div
+USB5
+Current Limit
+00
+200mA/div
+200mA/div
+200mA/div
+IOUT
+IIN
+VIN
+(5V)
+IBAT
+Input collapses
+Input current limit is
+reduced to prevent
+crashing the supply
+Input regulated to VIN_DPM
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+Input DPM Mode (VIN-DPM)
+The bq2407x utilizes the VIN-DPM mode for operation from current-limited USB ports. When EN1 and EN2 are
+configured for USB100 (EN2=0, EN1=0) or USB500 (EN2=0, EN2=1) modes, the input voltage is monitored. If
+VIN falls to VIN-DPM, the input current limit is reduced to prevent the input voltage from falling further. This prevents
+the bq2407x from crashing poorly designed or incorrectly configured USB sources. Figure 36 shows the VIN-DPM
+behavior to a current limited source. In this figure, the input source has a 400mA current limit and the device is in
+USB500 mode (EN1=1, EN2=0).
+Figure 36. VIN-DPM Waveform
+DPPM Mode
+When the sum of the charging and system load currents exceeds the maximum input current (programmed with
+EN1, EN2 and ILIM pins), the voltage at OUT decreases. Once the voltage on the OUT pin falls to VDPPM, the
+bq2407x enters DPPM mode. In this mode, the charging current is reduced as the OUT current increases in
+order to maintain the system output. Battery termination is disabled while in DPPM mode.
+Battery Supplement Mode
+While in DPPM mode, if the charging current falls to zero and the system load current increases beyond the
+programmed input current limit, the voltage at OUT reduces further. When the OUT voltage drops below the
+VBSUP1 threshold, the battery supplements the system load. The battery stops supplementing the system load
+when the voltage at OUT rises above the VBSUP2 threshold.
+During supplement mode, the battery supplement current is not regulated (BAT-FET is fully on), however there is
+a short circuit protection circuit built in. Figure 5 demonstrates supplement mode. If during battery supplement
+mode, the voltage at OUT drops VO(SC2) below the BAT voltage, the OUT output is turned off if the overload
+exists after tDGL(SC2). The short circuit recovery timer then starts counting. After tREC(SC2), OUT turns on and
+attempts to restart. If the short circuit remains, OUT is turned off and the counter restarts. Battery termination is
+disabled while in supplement mode.
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+19
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+A
+1200 mA
+900 mA
+400 mA
+0 mA
+IOUT
+900 mA
+500 mA
+0 mA
+IIN
+500 mA
+-300 mA
+0 mA
+IBAT
+3.8 V
+3.7 V
+~3.6 V
+VOUT
+DPPM Loop Active Supplement Mode
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+Figure 37. bq24072 DPPM and Battery Supplement Modes (VOREG = VBAT + 225mV, VBAT = 3.6V)
+20
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+A
+1200 mA
+900 mA
+400 mA
+0 mA
+IOUT
+900 mA
+500 mA
+0 mA
+IIN
+500 mA
+-300 mA
+0 mA
+IBAT
+4.4 V
+4.3 V
+~3.6 V
+VOUT
+DPPM Loop Active Supplement Mode
+INPUT SOURCE NOT CONNECTED
+BATTERY CHARGING
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+Figure 38. bq24073 DPPM and Battery Supplement Modes (VOREG=4.4V, VBAT = 3.6V)
+When no source is connected to the IN input, OUT is powered strictly from the battery. During this mode the
+current into OUT is not regulated, similar to Battery Supplement Mode, however the short circuit circuitry is
+active. If the OUT voltage falls below the BAT voltage by 250mV for longer than tDGL(SC2), OUT is turned off. The
+short circuit recovery timer then starts counting. After tREC(SC2), OUT turns on and attempts to restart. If the short
+circuit remains, OUT is turned off and the counter restarts. This ON/OFF cycle continues until the overload
+condition is removed.
+Set CE low to initiate battery charging. First, the device checks for a short-circuit on the BAT pin by sourcing
+IBAT(SC) to the battery and monitoring the voltage. When the BAT voltage exceeds VBAT(SC), the battery charging
+continues. The battery is charged in three phases: conditioning pre-charge, constant current fast charge (current
+regulation) and a constant voltage tapering (voltage regulation). In all charge phases, an internal control loop
+monitors the IC junction temperature and reduces the charge current if an internal temperature threshold is
+exceeded.
+Figure 39 illustrates a normal Li-Ion charge cycle using the bq2407x:
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+21
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+PRECHARGE
+CC FAST CHARGE
+CV TAPER
+DONE
+Battery Voltage
+Battery Current
+CHG = Hi-z
+VBAT(REG)
+IO(CHG)
+VLOWV
+I(PRECHG)
+I(TERM)
+CHARGE CURRENT TRANSLATOR
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+Figure 39. Typical Charge Cycle
+In the pre-charge phase, the battery is charged at with the pre-charge current (IPRECHG). Once the battery voltage
+crosses the VLOWV threshold, the battery is charged with the fast-charge current (ICHG). As the battery voltage
+reaches VBAT(REG), the battery is held at a constant voltage of VBAT(REG) and the charge current tapers off as the
+battery approaches full charge. When the battery current reaches ITERM, the CHG pin indicates charging done by
+going high-impedance.
+Note that termination detection is disabled whenever the charge rate is reduced because of the actions of the
+thermal loop, the DPPM loop or the VIN(LOW) loop.
+The value of the fast-charge current is set by the resistor connected from the ISET pin to VSS, and is given by
+the equation
+ICHG = KISET/RISET
+The charge current limit is adjustable up to 1.5A. The valid resistor range is 590Ωto 3 kΩ. Note that if ICHG is
+programmed as greater than the input current limit, the battery will not charge at the rate of ICHG, but at the
+slower rate of IIN(MAX) (minus the load current on the OUT pin, if any). In this case, the charger timers will be
+proportionately slowed down.
+When the charger is enabled, internal circuits generate a current proportional to the charge current at the ISET
+input. The current out of ISET is 1/400 (±10%) of the charge current. This current, when applied to the external
+charge current programming resistor, RISET, generates an analog voltage that can be monitored by an external
+host to calculate the current sourced from BAT.
+VISET = ICHARGE / 400 × RISET
+22
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+Start Precharge
+CHG = Low
+Battery short detected?
+Yes
+No
+No
+tPRECHARGE
+Elapsed?
+Begin Charging
+End Charge
+Flash CHG
+IBAT < ITERM
+Yes
+Yes
+TD = Low
+(’72, ’73 Only)
+( 74
+’
+, ’75 = YES)
+No
+Termination Reached
+BATTFET Off
+Wait for VBAT < VRCH
+Yes
+No
+VBAT > VLOWV
+Start Fastcharge
+ICHARGE set by ISET
+No
+End Charge
+Flash CHG
+No
+tFASTCHARGE
+Elapsed?
+Charge Done
+CHG = Hi-Z
+VBAT < VRCH
+No
+Battery Detected?
+Run Battery Detection
+Yes
+Yes
+No
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+Figure 40. Battery Charging Flow Diagram
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+23
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+ADJUSTABLE TERMINATION THRESHOLD (ITERM Input, bq24074)
+TERMINATION DISABLE (TD Input, bq24072, bq24073)
+BATTERY DETECTION AND RECHARGE
+BATTERY DISCONNECT (SYSOFF Input, bq24075)
+DYNAMIC CHARGE TIMERS (TMR Input)
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+The termination current threshold in the bq24074 is user-programmable. Set the termination current by
+connecting a resistor from ITERM to VSS. For USB100 mode (EN1 = EN2 = Low), the termination current value
+is calculated as:
+ITERM = 0.01 × RITERM/ RISET
+In the other input current limit modes (EN1 ≠EN2), the termination current value is calculated as:
+ITERM = 0.03 × RITERM/ RISET
+The termination current is programmable up to 50% of the fastcharge current. The RITERM resistor must be less
+than 15 kΩ. Leave ITERM unconnected to select the default internally set termination current.
+The bq24072 and bq24073 contain a TD input that allows termination to be enabled/ disabled. Connect TD to a
+logic high to disable charge termination. When termination is disabled, the device goes through the pre-charge,
+fast-charge and CV phases, then remains in the CV phase. During the CV phase, the charger maintains the
+output voltage at BAT equal to VBAT(REG), and charging current does not terminate. The charge current is set by
+ICHG or IINmax, whichever is less. Battery detection is not performed. The CHG output is high impedance once
+the current falls below ITERM and does not go low until the input power or CE are toggled. When termination is
+disabled, the pre-charge and fast-charge safety timers are also disabled. Battery pack temperature sensing (TS
+pin functionality) is disabled if the TD pin is high and the TS pin is unconnected or pulled up to VIN.
+The bq2407x automatically detects if a battery is connected or removed. Once a charge cycle is complete, the
+battery voltage is monitored. When the battery voltage falls below VRCH, the battery detection routine is run.
+During battery detection, current (IBAT(DET)) is pulled from the battery for a duration tDET to see if the voltage on
+BAT falls below VLOWV. If not, charging begins. If it does, then it indicates that the battery is missing or the
+protector is open. Next, the precharge current is applied for tDET to close the protector if possible. If VBAT < VRCH,
+then the protector closed and charging is initiated. If VBAT > VRCH, then the battery is determined to be missing
+and the detection routine continues.
+The bq24075 features a SYSOFF input that allows the user to turn the FET Q2 off and disconnect the battery
+from the OUT pin. This is useful for disconnecting the system load from the battery, factory programming where
+the battery is not installed or for host side impedance track fuel gauging, such as bq27500, where the battery
+open circuit voltage level must be detected before the battery charges or discharges. The /CHG output remains
+low when SYSOFF is high. Connect SYSOFF to VSS, to turn Q2 on for normal operation. SYSOFF is internally
+pulled to VBAT through ~5 MΩresistor.
+The bq2407x devices contain internal safety timers for the pre-charge and fast-charge phases to prevent
+potential damage to the battery and the system. The timers begin at the start of the respective charge cycles.
+The timer values are programmed by connecting a resistor from TMR to VSS. The resistor value is calculated
+using the following equation:
+tPRECHG = KTMR × RTMR
+tMAXCHG = 10 × KTMR × RTMR
+Leave TMR unconnected to select the internal default timers. Disable the timers by connecting TMR to VSS.
+Note that timers are suspended when the device is in thermal shutdown, and the timers are slowed proportionally
+to the charge current when the device enters thermal regulation. For the bq24072 and bq24073, the timers are
+disabled when TD is connected to a high logic level.
+During the fast charge phase, several events increase the timer durations.
+1. The system load current activates the DPPM loop which reduces the available charging current
+2. The input current is reduced because the input voltage has fallen to VIN(LOW)
+3. The device has entered thermal regulation because the IC junction temperature has exceeded TJ(REG)
+24
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+STATUS INDICATORS (PGOOD, CHG)
+THERMAL REGULATION AND THERMAL SHUTDOWN
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+During each of these events, the internal timers are slowed down proportionately to the reduction in charging
+current. For example, if the charging current is reduced by half for two minutes, the timer clock is reduced to half
+the frequency and the counter counts half as fast resulting in only one minute of "counting" time.
+If the pre charge timer expires before the battery voltage reaches VLOWV, the bq2407x indicates a fault condition.
+Additionally, if the battery current does not fall to ITERM before the fast charge timer expires, a fault is indicated.
+The CHG output flashes at approximately 2 Hz to indicate a fault condition. The fault condition is cleared by
+toggling CE or the input power, entering/ exiting USB suspend mode, or an OVP event.
+The bq2407x contains two open-drain outputs that signal its status. The PGOOD output signals when a valid
+input source is connected. PGOOD is low when (VBAT + VIN(DT)) < VIN < VOVP. When the input voltage is outside
+of this range, PGOOD is high impedance.
+The charge cycle after power-up, CE going low, or exiting OVP is indicated with the CHG pin on (low - LED on),
+whereas all refresh (subsequent) charges will result in the CHG pin off (open - LED off). In addition, the CHG
+signals timer faults by flashing at approximately 2 Hz.
+PGOOD STATUS INDICATOR
+Input State
+PGOOD Output
+VIN < VUVLO
+Hi impedance
+VUVLO < VIN < VIN(DT)
+Hi impedance
+VIN(DT) < VIN < VOVP
+Low
+VIN > VOVP
+Hi impedance
+CHG STATUS INDICATOR
+Charge State
+CHG Output
+Charging
+Low (for first charge cycle)
+Charging suspended by thermal loop
+Safety timers expired
+Flashing at 2Hz
+Charging done
+Recharging after termination
+Hi impedance
+IC disabled or no valid input power
+Battery absent
+The bq2407x contain a thermal regulation loop that monitors the die temperature. If the temperature exceeds
+TJ(REG), the device automatically reduces the charging current to prevent the die temperature from increasing
+further. In some cases, the die temperature continues to rise despite the operation of the thermal loop,
+particularly under high VIN and heavy OUT system load conditions. Under these conditions, if the die
+temperature increases to TJ(OFF), the input FET Q1 is turned OFF. FET Q2 is turned ON to ensure that the
+battery still powers the load on OUT. Once the device die temperature cools by TJ(OFF-HYS), the input FET Q1 is
+turned on and the device returns to thermal regulation. Continuous overtemperature conditions result in a
+"hiccup" mode. During thermal regulation, the safety timers are slowed down proportionately to the reduction in
+current limit.
+Note that this feature monitors the die temperature of the bq2407x. This is not synonymous with ambient
+temperature. Self heating exists due to the power dissipated in the IC because of the linear nature of the battery
+charging algorithm and the LDO associated with OUT. A modified charge cycle with the thermal loop active is
+shown in Figure 41. Battery termination is disabled during thermal regulation.
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+25
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+PRECHARGE
+CC FAST
+CHARGE
+CV TAPER
+DONE
+THERMAL
+REGULATION
+Battery Voltage
+Battery Current
+HI-z
+IC Junction Temperature, TJ
+VO(REG)
+IO(CHG)
+V(LOWV)
+I(PRECHG)
+I(TERM)
+TJ(REG)
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+Figure 41. Charge Cycle Modified by Thermal Loop
+26
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+BATTERY PACK TEMPERATURE MONITORING
+2
+2
+1500μA
+(RHOT
+RCOLD)
+20
+5625μA
+(RCOLD-RHOT)
++ 105μW
+(RCOLD
+RHOT)
+RT1 =
+3000μA
+-
+´
++
+±
+´
+´
+´
+-
+1 V
+(R1 + RHOT)
+RT2 =
+250 μA
+RT1 + 250 μA
+RHOT
+1 V
+´
+´
+´
+-
+(3)
+bq2407x
+TS
+TEMP
+PACK+
+PACK-
++
++
+VHOT
+VCOLD
+INTC
+RT2
+RT1
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+The bq2407x features an external battery pack temperature monitoring input. The TS input connects to the NTC
+thermistor in the battery pack to monitor battery temperature and prevent dangerous over-temperature
+conditions. During charging, INTC is sourced to TS and the voltage at TS is continuously monitored. If, at any
+time, the voltage at TS is outside of the operating range (VCOLD to VHOT), charging is suspended. The timers
+maintain their values but suspend counting. When the voltage measured at TS returns to within the operation
+window, charging is resumed and the timers continue counting. When charging is suspended due to a battery
+pack temperature fault, the CHG pin remains low and continues to indicate charging.
+For the bq24072 and bq24073, battery pack temperature sensing is disabled when termination is disabled (TD =
+High) and the voltage at TS is greater than VDIS(TS). For applications that do not require the TS monitoring
+function, connect a 10kΩresistor from TS to VSS to set the TS voltage at a valid level and maintain charging.
+The allowed temperature range for 103AT-2 type thermistor is 0°C to 50°C. However, the user may increase the
+range by adding two external resistors. See Figure 42 for the circuit details. The values for RT1 and RT2 are
+calculated using the following equations:
+(2)
+RHOT and RCOLD are the thermistor resistance at the desired hot and cold temperatures, respectively. Note
+that the temperature window cannot be tightened more than using only the thermistor connected to TS, it
+can only be extended.
+Figure 42. Extended TS Pin Thresholds
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+27
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+APPLICATIONS INFORMATION
+bq2407x CHARGER DESIGN EXAMPLE
+Requirements
+Calculations
+TS Function
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+Refer to Figure 26 to Figure 28 for Schematics of the Design Example.
+•
+Supply voltage = 5V
+•
+Fast charge current of approximately 800 mA; ISET - pin 16
+•
+Input Current Limit =1.3A; ILIM - pin 12
+•
+Termination Current Threshold = 110mA; ITERM – pin 15 (bq24074 only)
+•
+Safety timer duration, Fast-Charge = 6.25 hours; TMR – pin 14
+•
+TS – Battery Temperature Sense = 10kΩNTC (103AT-2)
+Program the Fast Charge Current (ISET):
+RISET = KISET / ICHG
+KISET = 890 AΩfrom the electrical characteristics table.
+RISET = 890AΩ/0.8A = 1.1125 kΩ
+Select the closest standard value, which for this case is 1.13kΩ. Connect this resistor between ISET (pin 16) and
+VSS.
+Program the Input Current Limit (ILIM)
+RILIM = KILIM / II_MAX
+KILIM = 1550 AΩfrom the electrical characteristics table.
+RISET = 1550AΩ/ 1.3A = 1.192 kΩ
+Select the closest standard value, which for this case is 1.18 kΩ. Connect this resistor between ILIM (pin 12) and
+VSS.
+Program the Termination Current Threshold (ITERM) (bq24074 only)
+RITERM = ITERM × RISET / 0.030
+RISET = 1.13 kΩfrom the above calculation.
+RITERM = 110mA × 1.13 kΩ/ 0.030 = 4.143 kΩ
+Select the closest standard value, which for this case is 4.12kΩ. Connect this resistor between ITERM (pin 15)
+and VSS. Note that when in USB100 mode (EN1 = EN2 = VSS), the termination threshold is 1/3 of the normal
+threshold.
+Program 6.25-hour Fast-Charge Safety Timer (TMR)
+RTMR = tMAXCHG / (10 × KTMR)
+KTMR = 48 s/kΩfrom the electrical characteristics table.
+RTMR = (6.25 hr × 3600 s/hr) / (10 × 45 s/kΩ) = 46.8kΩ
+Select the closest standard value, which for this case is 46.4 kΩ. Connect this resistor between TMR (pin 2) and
+VSS.
+Use a 10kΩNTC thermistor in the battery pack (103AT-2). For applications that do not require the TS monitoring
+function, connect a 10kΩresistor from TS to VSS to set the TS voltage at a valid level and maintain charging.
+28
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+CHG and PGOOD
+Termination Disable (TD) (bq24072, bq24073 only)
+System ON/OFF (SYSOFF) (bq24075 only)
+SELECTING IN, OUT AND BAT pin CAPACITORS
+THERMAL PACKAGE
+bq24072, bq24073
+bq24074, bq24075
+www.ti.com...................................................................................................................................... SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008
+LED Status: connect a 1.5kΩresistor in series with a LED between OUT and CHG to indicate charging status.
+Connect a 1.5kΩresistor in series with a LED between OUT and PGOOD to indicate when a valid input source is
+connected.
+Processor Monitoring Status: connect a pullup resistor (on the order of 100 kΩ) between the processor’s power
+rail and CHG and PGOOD
+Connect TD high to disable termination. Connect TD low to enable termination.
+Connect SYSOFF high to disconnect the battery from the system load. Connect SYSOFF low for normal
+operation
+In most applications, all that is needed is a high-frequency decoupling capacitor (ceramic) on the power pin,
+input, output and battery pins. Using the values shown on the application diagram, is recommended. After
+evaluation of these voltage signals with real system operational conditions, one can determine if capacitance
+values can be adjusted toward the minimum recommended values (DC load application) or higher values for fast
+high amplitude pulsed load applications. Note if designed high input voltage sources (bad adaptors or wrong
+adaptors), the capacitor needs to be rated appropriately. Ceramic capacitors are tested to 2x their rated values
+so a 16V capacitor may be adequate for a 30V transient (verify tested rating with capacitor manufacturer).
+The bq24072/3/4/5 family is packaged in a thermally enhanced MLP package. The package includes a thermal
+pad to provide an effective thermal contact between the IC and the printed circuit board (PCB). The power pad
+should be directly connected to the VSS pin. Full PCB design guidelines for this package are provided in the
+application note entitled: QFN/SON PCB Attachment Application Note (SLUA271). The most common measure
+of package thermal performance is thermal impedance (θJA ) measured (or modeled) from the chip junction to the
+air surrounding the package surface (ambient). The mathematical expression for θJA is:
+θJA = (TJ - T) / P
+Where:
+TJ = chip junction temperature
+T = ambient temperature
+P = device power dissipation
+Factors that can influence the measurement and calculation of θJA include:
+1. Whether or not the device is board mounted
+2. Trace size, composition, thickness, and geometry
+3. Orientation of the device (horizontal or vertical)
+4. Volume of the ambient air surrounding the device under test and airflow
+5. Whether other surfaces are in close proximity to the device being tested
+Due to the charge profile of Li-Ion batteries the maximum power dissipation is typically seen at the beginning of
+the charge cycle when the battery voltage is at its lowest. Typically after fast charge begins the pack voltage
+increases to ≈3.4V within the first 2 minutes. The thermal time constant of the assembly typically takes a few
+minutes to heat up so when doing maximum power dissipation calculations, 3.4V is a good minimum voltage to
+use. This is verified, with the system and a fully discharged battery, by plotting temperature on the bottom of the
+PCB under the IC (pad should have multiple vias), the charge current and the battery voltage as a function of
+time. The fast charge current will start to taper off if the part goes into thermal regulation.
+Copyright © 2008, Texas Instruments Incorporated
+Submit Documentation Feedback
+29
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+Half-Wave Adaptors
+Sleep Mode
+Layout Tips
+bq24072, bq24073
+bq24074, bq24075
+SLUS810A–SEPTEMBER 2008–REVISED DECEMBER 2008...................................................................................................................................... www.ti.com
+The device power dissipation, P, is a function of the charge rate and the voltage drop across the internal
+PowerFET. It can be calculated from the following equation when a battery pack is being charged :
+P = [V(IN) – V(OUT)] × I(OUT) + [V(OUT) – V(BAT)] × I(BAT)
+The thermal loop feature reduces the charge current to limit excessive IC junction temperature. It is
+recommended that the design not run in thermal regulation for typical operating conditions (nominal input voltage
+and nominal ambient temperatures) and use the feature for non typical situations such as hot environments or
+higher than normal input source voltage. With that said, the IC will still perform as described, if the thermal loop
+is always active.
+Some adapters implement a half rectifier topology, which causes the adapter output voltage to fall below the
+battery voltage during part of the cycle. To enable operation with adapters under those conditions, the bq2407x
+family keeps the charger on for at least 20 msec (typical) after the input power puts the part in sleep mode. This
+feature enables use of external adapters using 50 Hz networks. The input must not drop below the UVLO voltage
+for the charger to work properly. Thus, the battery voltage should be above the UVLO to help prevent the input
+from dropping out. Additional input capacitance may be needed.
+When the input is between VUVLO and VIN(DT), the device enters sleep mode. After entering sleep mode for
+>20mS the internal FET connection between the IN and OUT pin is disabled and pulling the input to ground will
+not discharge the battery, other than the leakage on the BAT pin. If one has a full 1000mAHr battery and the
+leakage is 10µA, then it would take 1000mAHr/10µA = 100000 hours (11.4 years) to discharge the battery. The
+battery’s self discharge is typically 5 times higher than this.
+•
+To obtain optimal performance, the decoupling capacitor from IN to GND (thermal pad) and the output filter
+capacitors from OUT to GND (thermal pad) should be placed as close as possible to the bq2407x, with short
+trace runs to both IN, OUT and GND (thermal pad).
+•
+All low-current GND connections should be kept separate from the high-current charge or discharge paths
+from the battery. Use a single-point ground technique incorporating both the small signal ground path and the
+power ground path.
+•
+The high current charge paths into IN pin and from the OUT pin must be sized appropriately for the maximum
+charge current in order to avoid voltage drops in these traces
+•
+The bq2407x family is packaged in a thermally enhanced MLP package. The package includes a thermal pad
+to provide an effective thermal contact between the IC and the printed circuit board (PCB); this thermal pad is
+also the main ground connection for the device. Connect the thermal pad to the PCB ground connection. Full
+PCB design guidelines for this package are provided in the application note entitled: QFN/SON PCB
+Attachment Application Note (SLUA271).
+30
+Submit Documentation Feedback
+Copyright © 2008, Texas Instruments Incorporated
+Product Folder Link(s): bq24072 bq24073 bq24074 bq24075
+
+PACKAGING INFORMATION
+Orderable Device
+Status (1)
+Package
+Type
+Package
+Drawing
+Pins Package
+Qty
+Eco Plan (2)
+Lead/Ball Finish
+MSL Peak Temp (3)
+BQ24072RGTR
+ACTIVE
+QFN
+RGT
+16
+3000
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24072RGTRG4
+ACTIVE
+QFN
+RGT
+16
+3000
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24072RGTT
+ACTIVE
+QFN
+RGT
+16
+250
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24072RGTTG4
+ACTIVE
+QFN
+RGT
+16
+250
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24073RGTR
+ACTIVE
+QFN
+RGT
+16
+3000
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24073RGTRG4
+ACTIVE
+QFN
+RGT
+16
+3000
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24073RGTT
+ACTIVE
+QFN
+RGT
+16
+250
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24073RGTTG4
+ACTIVE
+QFN
+RGT
+16
+250
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24074RGTR
+ACTIVE
+QFN
+RGT
+16
+3000
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24074RGTRG4
+ACTIVE
+QFN
+RGT
+16
+3000
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24074RGTT
+ACTIVE
+QFN
+RGT
+16
+250
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24074RGTTG4
+ACTIVE
+QFN
+RGT
+16
+250
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24075RGTR
+ACTIVE
+QFN
+RGT
+16
+3000
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24075RGTRG4
+ACTIVE
+QFN
+RGT
+16
+3000
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24075RGTT
+ACTIVE
+QFN
+RGT
+16
+250
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+BQ24075RGTTG4
+ACTIVE
+QFN
+RGT
+16
+250
+Green (RoHS &
+no Sb/Br)
+CU NIPDAU
+Level-2-260C-1 YEAR
+(1) The marketing status values are defined as follows:
+ACTIVE: Product device recommended for new designs.
+LIFEBUY: TI has announced that the device will be discontinued, and a lifetime-buy period is in effect.
+NRND: Not recommended for new designs. Device is in production to support existing customers, but TI does not recommend using this part in
+a new design.
+PREVIEW: Device has been announced but is not in production. Samples may or may not be available.
+OBSOLETE: TI has discontinued the production of the device.
+(2) Eco Plan - The planned eco-friendly classification: Pb-Free (RoHS), Pb-Free (RoHS Exempt), or Green (RoHS & no Sb/Br) - please check
+http://www.ti.com/productcontent for the latest availability information and additional product content details.
+TBD: The Pb-Free/Green conversion plan has not been defined.
+Pb-Free (RoHS): TI's terms "Lead-Free" or "Pb-Free" mean semiconductor products that are compatible with the current RoHS requirements
+for all 6 substances, including the requirement that lead not exceed 0.1% by weight in homogeneous materials. Where designed to be soldered
+at high temperatures, TI Pb-Free products are suitable for use in specified lead-free processes.
+Pb-Free (RoHS Exempt): This component has a RoHS exemption for either 1) lead-based flip-chip solder bumps used between the die and
+package, or 2) lead-based die adhesive used between the die and leadframe. The component is otherwise considered Pb-Free (RoHS
+compatible) as defined above.
+Green (RoHS & no Sb/Br): TI defines "Green" to mean Pb-Free (RoHS compatible), and free of Bromine (Br) and Antimony (Sb) based flame
+retardants (Br or Sb do not exceed 0.1% by weight in homogeneous material)
+PACKAGE OPTION ADDENDUM
+www.ti.com
+13-Nov-2008
+Addendum-Page 1
+
+(3) MSL, Peak Temp. -- The Moisture Sensitivity Level rating according to the JEDEC industry standard classifications, and peak solder
+temperature.
+Important Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is
+provided. TI bases its knowledge and belief on information provided by third parties, and makes no representation or warranty as to the
+accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take
+reasonable steps to provide representative and accurate information but may not have conducted destructive testing or chemical analysis on
+incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers and other limited
+information may not be available for release.
+In no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI
+to Customer on an annual basis.
+PACKAGE OPTION ADDENDUM
+www.ti.com
+13-Nov-2008
+Addendum-Page 2
+
+TAPE AND REEL INFORMATION
+*All dimensions are nominal
+Device
+Package
+Type
+Package
+Drawing
+Pins
+SPQ
+Reel
+Diameter
+(mm)
+Reel
+Width
+W1 (mm)
+A0 (mm)
+B0 (mm)
+K0 (mm)
+P1
+(mm)
+W
+(mm)
+Pin1
+Quadrant
+BQ24072RGTR
+QFN
+RGT
+16
+3000
+330.0
+12.4
+3.3
+3.3
+1.1
+8.0
+12.0
+Q2
+BQ24072RGTT
+QFN
+RGT
+16
+250
+180.0
+12.4
+3.3
+3.3
+1.1
+8.0
+12.0
+Q2
+BQ24073RGTR
+QFN
+RGT
+16
+3000
+330.0
+12.4
+3.3
+3.3
+1.1
+8.0
+12.0
+Q2
+BQ24073RGTT
+QFN
+RGT
+16
+250
+180.0
+12.4
+3.3
+3.3
+1.1
+8.0
+12.0
+Q2
+BQ24074RGTR
+QFN
+RGT
+16
+3000
+330.0
+12.4
+3.3
+3.3
+1.1
+8.0
+12.0
+Q2
+BQ24074RGTT
+QFN
+RGT
+16
+250
+180.0
+12.4
+3.3
+3.3
+1.1
+8.0
+12.0
+Q2
+BQ24075RGTR
+QFN
+RGT
+16
+3000
+330.0
+12.4
+3.3
+3.3
+1.1
+8.0
+12.0
+Q2
+BQ24075RGTT
+QFN
+RGT
+16
+250
+180.0
+12.4
+3.3
+3.3
+1.1
+8.0
+12.0
+Q2
+PACKAGE MATERIALS INFORMATION
+www.ti.com
+21-Nov-2008
+Pack Materials-Page 1
+
+*All dimensions are nominal
+Device
+Package Type
+Package Drawing
+Pins
+SPQ
+Length (mm)
+Width (mm)
+Height (mm)
+BQ24072RGTR
+QFN
+RGT
+16
+3000
+346.0
+346.0
+29.0
+BQ24072RGTT
+QFN
+RGT
+16
+250
+190.5
+212.7
+31.8
+BQ24073RGTR
+QFN
+RGT
+16
+3000
+346.0
+346.0
+29.0
+BQ24073RGTT
+QFN
+RGT
+16
+250
+190.5
+212.7
+31.8
+BQ24074RGTR
+QFN
+RGT
+16
+3000
+346.0
+346.0
+29.0
+BQ24074RGTT
+QFN
+RGT
+16
+250
+190.5
+212.7
+31.8
+BQ24075RGTR
+QFN
+RGT
+16
+3000
+346.0
+346.0
+29.0
+BQ24075RGTT
+QFN
+RGT
+16
+250
+190.5
+212.7
+31.8
+PACKAGE MATERIALS INFORMATION
+www.ti.com
+21-Nov-2008
+Pack Materials-Page 2
+
+
+
+
+IMPORTANT NOTICE
+Texas Instruments Incorporated and its subsidiaries (TI) reserve the right to make corrections, modifications, enhancements, improvements,
+and other changes to its products and services at any time and to discontinue any product or service without notice. Customers should
+obtain the latest relevant information before placing orders and should verify that such information is current and complete. All products are
+sold subject to TI’s terms and conditions of sale supplied at the time of order acknowledgment.
+TI warrants performance of its hardware products to the specifications applicable at the time of sale in accordance with TI’s standard
+warranty. Testing and other quality control techniques are used to the extent TI deems necessary to support this warranty. Except where
+mandated by government requirements, testing of all parameters of each product is not necessarily performed.
+TI assumes no liability for applications assistance or customer product design. Customers are responsible for their products and
+applications using TI components. To minimize the risks associated with customer products and applications, customers should provide
+adequate design and operating safeguards.
+TI does not warrant or represent that any license, either express or implied, is granted under any TI patent right, copyright, mask work right,
+or other TI intellectual property right relating to any combination, machine, or process in which TI products or services are used. Information
+published by TI regarding third-party products or services does not constitute a license from TI to use such products or services or a
+warranty or endorsement thereof. Use of such information may require a license from a third party under the patents or other intellectual
+property of the third party, or a license from TI under the patents or other intellectual property of TI.
+Reproduction of TI information in TI data books or data sheets is permissible only if reproduction is without alteration and is accompanied
+by all associated warranties, conditions, limitations, and notices. Reproduction of this information with alteration is an unfair and deceptive
+business practice. TI is not responsible or liable for such altered documentation. Information of third parties may be subject to additional
+restrictions.
+Resale of TI products or services with statements different from or beyond the parameters stated by TI for that product or service voids all
+express and any implied warranties for the associated TI product or service and is an unfair and deceptive business practice. TI is not
+responsible or liable for any such statements.
+TI products are not authorized for use in safety-critical applications (such as life support) where a failure of the TI product would reasonably
+be expected to cause severe personal injury or death, unless officers of the parties have executed an agreement specifically governing
+such use. Buyers represent that they have all necessary expertise in the safety and regulatory ramifications of their applications, and
+acknowledge and agree that they are solely responsible for all legal, regulatory and safety-related requirements concerning their products
+and any use of TI products in such safety-critical applications, notwithstanding any applications-related information or support that may be
+provided by TI. Further, Buyers must fully indemnify TI and its representatives against any damages arising out of the use of TI products in
+such safety-critical applications.
+TI products are neither designed nor intended for use in military/aerospace applications or environments unless the TI products are
+specifically designated by TI as military-grade or "enhanced plastic." Only products designated by TI as military-grade meet military
+specifications. Buyers acknowledge and agree that any such use of TI products which TI has not designated as military-grade is solely at
+the Buyer's risk, and that they are solely responsible for compliance with all legal and regulatory requirements in connection with such use.
+TI products are neither designed nor intended for use in automotive applications or environments unless the specific TI products are
+designated by TI as compliant with ISO/TS 16949 requirements. Buyers acknowledge and agree that, if they use any non-designated
+products in automotive applications, TI will not be responsible for any failure to meet such requirements.
+Following are URLs where you can obtain information on other Texas Instruments products and application solutions:
+Products
+Applications
+Amplifiers
+amplifier.ti.com
+Audio
+www.ti.com/audio
+Data Converters
+dataconverter.ti.com
+Automotive
+www.ti.com/automotive
+DSP
+dsp.ti.com
+Broadband
+www.ti.com/broadband
+Clocks and Timers
+www.ti.com/clocks
+Digital Control
+www.ti.com/digitalcontrol
+Interface
+interface.ti.com
+Medical
+www.ti.com/medical
+Logic
+logic.ti.com
+Military
+www.ti.com/military
+Power Mgmt
+power.ti.com
+Optical Networking
+www.ti.com/opticalnetwork
+Microcontrollers
+microcontroller.ti.com
+Security
+www.ti.com/security
+RFID
+www.ti-rfid.com
+Telephony
+www.ti.com/telephony
+RF/IF and ZigBee® Solutions
+www.ti.com/lprf
+Video & Imaging
+www.ti.com/video
+Wireless
+www.ti.com/wireless
+Mailing Address: Texas Instruments, Post Office Box 655303, Dallas, Texas 75265
+Copyright © 2008, Texas Instruments Incorporated

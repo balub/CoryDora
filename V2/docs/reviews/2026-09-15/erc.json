@@ -1,0 +1,191 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-15T23:45:24",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.1",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/25b15ccf-5658-4325-b460-739dbb3cdc94",
+            "violations": [
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 1 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 0.9779
+                            },
+                            "uuid": "2afe2f92-90c1-4d71-8c11-c86c1a330082"
+                        },
+                        {
+                            "description": "Symbol #PWR025 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.3175,
+                                "y": 0.9398
+                            },
+                            "uuid": "cef9d903-2bb1-4e0a-8a6c-9b67fcd006dd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 23 [D-, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.6223,
+                                "y": 1.4859
+                            },
+                            "uuid": "a3856de9-4218-4dde-a278-9b1f8697c26d"
+                        },
+                        {
+                            "description": "Symbol U4 Pin 3 [I/O2, Passive, Line]",
+                            "pos": {
+                                "x": 0.7239,
+                                "y": 0.6731
+                            },
+                            "uuid": "b422a52f-f1fc-40d1-83f0-10b6b5c85979"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 24 [D+, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.6477,
+                                "y": 1.4859
+                            },
+                            "uuid": "fc4962c4-5a60-4ee6-b6b6-9e64f9e2cc00"
+                        },
+                        {
+                            "description": "Symbol U4 Pin 1 [I/O1, Passive, Line]",
+                            "pos": {
+                                "x": 0.7239,
+                                "y": 0.6477
+                            },
+                            "uuid": "b7161582-1f09-472f-aa9b-be140863a027"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 25 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.6731,
+                                "y": 1.4859
+                            },
+                            "uuid": "f86c4374-7a5a-4eb0-83c4-6ca7bc6d1d17"
+                        },
+                        {
+                            "description": "Symbol #PWR031 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.6985,
+                                "y": 1.5494
+                            },
+                            "uuid": "9a21ed34-db49-45d3-b986-8303f935377a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 37 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.9779,
+                                "y": 1.4859
+                            },
+                            "uuid": "0f4934ab-09fa-4c78-978a-107d83f1eb05"
+                        },
+                        {
+                            "description": "Symbol #PWR032 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.9779,
+                                "y": 1.5494
+                            },
+                            "uuid": "cf8aef7c-bf74-42cc-af18-c3ed340d9d49"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Symbol 'SolderJumper_2_Open' doesn't match copy in library 'Jumper'",
+                    "items": [
+                        {
+                            "description": "Symbol JP1 [SolderJumper_2_Open]",
+                            "pos": {
+                                "x": 2.4003,
+                                "y": 0.4191
+                            },
+                            "uuid": "5b1d82b3-7d5e-48a9-9ca6-7bb123eca753"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Both +BATT and Bat_PWR are attached to the same items; +BATT will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR042 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 2.4765,
+                                "y": 0.2667
+                            },
+                            "uuid": "d2f7a155-3cb6-4ed5-9d90-c51fbaab3d51"
+                        },
+                        {
+                            "description": "Label 'Bat_PWR'",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 0.3683
+                            },
+                            "uuid": "8c91923b-f34f-4bdf-b9b2-f67aba35216d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                }
+            ]
+        }
+    ],
+    "source": "CoryDoraV2.kicad_sch"
+}
